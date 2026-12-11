@@ -1,5 +1,53 @@
 # GPU_history_website_McCullen_M
 This is the Repository for a website showing the history of all GPU's (Graphical Processing Unit)
 
+this is a work in progress
 
-IMPORTANT ---- AMD/Nvidia WORKSTATION GPUS NEEDED (different Json file)
+**IMPORTANT** ---- AMD/Nvidia WORKSTATION GPUS NEEDED (different Json file)
+
+**Brands:**
+
+- 3dfx Interactive
+- 3dlabs
+- Alliance Semiconductor
+- AMD
+- Appian Technology
+- ARK Logic
+- ArtX
+- ATI Technologies
+- Avance Logic
+- BitBoys
+- Chips and Technologies
+- Chromatic Research
+- Cirrus Logic
+- Commodore
+- Genoa Systems
+- Glenfly
+- Headland Technology
+- Hitachi
+- IBM
+- Innosilicon
+- Intel
+- Integrated Information Technology
+- Macronix
+- Matrox
+- Media Vision
+- Moore Threads
+- NEC
+- Neo Magic
+- Number Nine Visual Technology
+- Nvidia
+- Oak Technology
+- OPTi
+- Paradise Systems (Western Digital)
+- PowerVR
+- Real3D
+- Rendition
+- S3-Graphics (SGI)
+- SiS (Silicon Intergrated Systems)
+- Texas Intruments (TI)
+- Trident Microsystems
+- Tseng Labs
+- Weitek
+- XGI
+- Zhaoxin
