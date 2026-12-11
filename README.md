@@ -5,6 +5,14 @@ this is a work in progress
 
 **IMPORTANT** ---- AMD/Nvidia WORKSTATION GPUS NEEDED (different Json file)
 
+**To-Do**
+
+- Add HTML pages:
+    - Homepage
+    - Information pages about each brand
+    - Information pages about each 'big' GPU's jumps
+- add CSS pages to each HTML page
+
 **Brands:**
 
 - 3dfx Interactive
@@ -52,6 +60,8 @@ this is a work in progress
 - XGI
 - Zhaoxin
 
+each brand gets its own _GPU_Database so then the user can filter / chose which one they want 
+
 **CODE**
 
 HTML, CSS -- presentation
@@ -71,3 +81,4 @@ Json -- Data bases
     "status": "Discontinued",
     "notes": "Low-power portable VGA controller supporting monochrome and color LCD panels alongside simultaneous CRT output for early 286/386 notebooks."
   }
+
