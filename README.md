@@ -2,4 +2,4 @@
 This is the Repository for a website showing the history of all GPU's (Graphical Processing Unit)
 
 
-IMPORTANT ---- AMD WORKSTATION GPUS NEEDED
+IMPORTANT ---- AMD/Nvidia WORKSTATION GPUS NEEDED (different Json file)
