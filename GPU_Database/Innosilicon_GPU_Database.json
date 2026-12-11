@@ -1,0 +1,50 @@
+[
+  {
+    "id": "innosilicon-fenghua-1-type-a",
+    "brand": "Innosilicon",
+    "name": "Innosilicon Fenghua No. 1 Type A (Fantasy One Type A)",
+    "chipset": "Fenghua 1 (IMG BXT-32-1024)",
+    "releaseYear": 2021,
+    "bus": ["PCIe 4.0 x16"],
+    "vram": "4 GB / 8 GB / 16 GB GDDR6 / GDDR6X",
+    "coreClockMHz": null,
+    "status": "Active",
+    "notes": "Single-chip desktop, workstation, and cloud GPU built on Imagination Technologies' 9-core PowerVR BXT architecture (12nm/7nm-class); delivers up to 5 TFLOPS FP32, 25 TOPS INT8, 160 GPixel/s, 128-bit bus (304 GB/s), and DirectX 11/12, Vulkan 1.2, and OpenGL 4.0 support at 20W-50W TDP."
+  },
+  {
+    "id": "innosilicon-fenghua-1-type-b",
+    "brand": "Innosilicon",
+    "name": "Innosilicon Fenghua No. 1 Type B (Fantasy One Type B)",
+    "chipset": "Dual Fenghua 1 (IMG BXT-32-1024)",
+    "releaseYear": 2021,
+    "bus": ["PCIe 4.0 x16"],
+    "vram": "Up to 32 GB GDDR6X",
+    "coreClockMHz": null,
+    "status": "Active",
+    "notes": "Dual-GPU flagship cloud and workstation card linking two Fenghua 1 dies via Innosilicon's proprietary Innolink chiplet interconnect; doubles throughput to 10 TFLOPS FP32, 50 TOPS INT8, and 320 GPixel/s, supporting up to 32 simultaneous 1080p60 cloud streams."
+  },
+  {
+    "id": "innosilicon-fenghua-2",
+    "brand": "Innosilicon",
+    "name": "Innosilicon Fenghua No. 2 (Fantasy Two)",
+    "chipset": "Fenghua 2 (MA3F99A4 / IMG PowerVR B-Series)",
+    "releaseYear": 2022,
+    "bus": ["PCIe 3.0 x8"],
+    "vram": "2 GB / 4 GB / 8 GB LPDDR4 / LPDDR4X / LPDDR5 / LPDDR5X",
+    "coreClockMHz": 1300,
+    "status": "Active",
+    "notes": "Ultra-low-power (4W-15W TGP) 14nm fanless desktop, laptop, and industrial GPU with an integrated RISC-V PUF security core; delivers 1.5 TFLOPS FP32, 12.5 TOPS INT8, 48 GPixel/s fillrate, and DirectX 11/12, Vulkan 1.2, and OpenGL 4.0 support."
+  },
+  {
+    "id": "innosilicon-fenghua-3",
+    "brand": "Innosilicon",
+    "name": "Innosilicon Fenghua No. 3 (Fantasy Three)",
+    "chipset": "Fenghua 3 (Domestic RISC-V Nanhu V3 + Custom GPU)",
+    "releaseYear": 2025,
+    "bus": ["PCIe"],
+    "vram": "112 GB+ HBM",
+    "coreClockMHz": null,
+    "status": "Active",
+    "notes": "All-function AI and graphics GPU replacing PowerVR IP with a domestic RISC-V CPU (OpenCore Nanhu V3) and custom CUDA-compatible graphics core; features hardware ray tracing, DirectX 12, Vulkan 1.2, OpenGL 4.6, DICOM medical grayscale display, vGPU virtualization, and local 32B-72B LLM inference."
+  }
+]

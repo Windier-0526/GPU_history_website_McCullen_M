@@ -1,0 +1,26 @@
+[
+  {
+    "id": "artx-aladdin-7-igp",
+    "brand": "ArtX",
+    "name": "ArtX 1 (ALi Aladdin 7 IGP)",
+    "chipset": "ALi M1561",
+    "releaseYear": 2000,
+    "bus": ["IGP"],
+    "vram": "Up to 32 MB Shared SDRAM",
+    "coreClockMHz": 125,
+    "status": "Discontinued",
+    "notes": "Integrated 128-bit 3D graphics core built into the ALi Aladdin 7 Super Socket 7 northbridge; widely recognized as the first integrated GPU with hardware Transform & Lighting (T&L) for DirectX 7."
+  },
+  {
+    "id": "artx-flipper",
+    "brand": "ArtX",
+    "name": "Flipper",
+    "chipset": "Flipper",
+    "releaseYear": 2001,
+    "bus": ["Integrated"],
+    "vram": "24 MB 1T-SRAM + 3 MB Embedded 1T-SRAM",
+    "coreClockMHz": 162,
+    "status": "Discontinued",
+    "notes": "Custom 128-bit console GPU and system logic ASIC designed for the Nintendo GameCube, featuring 4 pixel pipelines, fixed-function TEV shading, and on-die 1T-SRAM frame/Z-buffers."
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "avance-logic-alg2101",
+    "brand": "Avance Logic",
+    "name": "ALG2101",
+    "chipset": "ALG2101",
+    "releaseYear": 1990,
+    "bus": ["ISA"],
+    "vram": "512 KB – 1 MB DRAM",
+    "coreClockMHz": 40,
+    "status": "Discontinued",
+    "notes": "Early 16-bit ISA SVGA 2D GUI accelerator supporting resolutions up to 1280x1024 and paired with external Avance Logic RAMDAC and clock synthesizer chips."
+  },
+  {
+    "id": "avance-logic-alg2201",
+    "brand": "Avance Logic",
+    "name": "ALG2201",
+    "chipset": "ALG2201",
+    "releaseYear": 1993,
+    "bus": ["ISA", "VLB"],
+    "vram": "1 MB – 2 MB DRAM",
+    "coreClockMHz": 45,
+    "status": "Discontinued",
+    "notes": "32-bit 2D Windows GUI accelerator offering hardware BitBLT, hardware cursor support, and VESA Local Bus compatibility."
+  },
+  {
+    "id": "avance-logic-alg2228",
+    "brand": "Avance Logic",
+    "name": "ALG2228",
+    "chipset": "ALG2228",
+    "releaseYear": 1994,
+    "bus": ["ISA", "VLB"],
+    "vram": "1 MB – 2 MB DRAM",
+    "coreClockMHz": 50,
+    "status": "Discontinued",
+    "notes": "Popular budget VESA Local Bus 2D VGA controller with a 32-bit memory bus, commonly used on OEM 486 cards such as the Hercules Stingray VL."
+  },
+  {
+    "id": "avance-logic-alg2301",
+    "brand": "Avance Logic",
+    "name": "ALG2301",
+    "chipset": "ALG2301",
+    "releaseYear": 1994,
+    "bus": ["PCI"],
+    "vram": "1 MB – 2 MB FPM DRAM",
+    "coreClockMHz": 50,
+    "status": "Discontinued",
+    "notes": "Avance Logic's first PCI-bus 2D graphics accelerator featuring a 32-bit core, fast DOS VGA throughput, and low power draw."
+  },
+  {
+    "id": "avance-logic-alg2302",
+    "brand": "Avance Logic",
+    "name": "ALG2302",
+    "chipset": "ALG2302",
+    "releaseYear": 1995,
+    "bus": ["PCI"],
+    "vram": "1 MB – 2 MB FPM / EDO DRAM",
+    "coreClockMHz": 55,
+    "status": "Discontinued",
+    "notes": "Cost-reduced PCI 2D VGA controller integrating an internal RAMDAC and clock generator for low-cost OEM desktop systems."
+  },
+  {
+    "id": "avance-logic-alg2032",
+    "brand": "Avance Logic",
+    "name": "ALG2032 (ALG2064)",
+    "chipset": "ALG2032",
+    "releaseYear": 1996,
+    "bus": ["PCI"],
+    "vram": "1 MB – 2 MB FPM / EDO DRAM",
+    "coreClockMHz": 60,
+    "status": "Discontinued",
+    "notes": "64-bit memory-bus 2D GUI and video accelerator featuring integrated 135 MHz true-color RAMDAC and hardware video scaling."
+  },
+  {
+    "id": "avance-logic-alg2564",
+    "brand": "Avance Logic",
+    "name": "ALG2564 (ALG25128)",
+    "chipset": "ALG2564",
+    "releaseYear": 1997,
+    "bus": ["PCI"],
+    "vram": "2 MB – 4 MB EDO DRAM",
+    "coreClockMHz": 65,
+    "status": "Discontinued",
+    "notes": "Final-generation Avance Logic 64-bit/128-bit 2D multimedia accelerator developed under Realtek ownership with enhanced DirectDraw video playback."
+  }
+]

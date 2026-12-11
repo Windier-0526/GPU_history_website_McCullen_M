@@ -1,0 +1,38 @@
+[
+  {
+    "id": "opti-92c168",
+    "brand": "OPTi",
+    "name": "92C168 LCD VGA Controller",
+    "chipset": "92C168",
+    "releaseYear": 1994,
+    "bus": ["ISA 16-bit", "VLB"],
+    "vram": "512 KB - 1 MB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Portable/notebook SVGA and flat-panel LCD controller designed for 486-era laptops, typically paired with the OPTi 92C160 clock generator."
+  },
+  {
+    "id": "opti-92c178",
+    "brand": "OPTi",
+    "name": "92C178 LCD VGA Controller",
+    "chipset": "92C178",
+    "releaseYear": 1995,
+    "bus": ["VLB", "PCI"],
+    "vram": "1 MB - 2 MB DRAM / EDO DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Low-power mobile GUI accelerator supporting simultaneous LCD and CRT output, BitBLT, line draw, polygon fill, and hardware cursor acceleration."
+  },
+  {
+    "id": "opti-82c264",
+    "brand": "OPTi",
+    "name": "82C264 True-Color GUI Accelerator",
+    "chipset": "82C264",
+    "releaseYear": 1996,
+    "bus": ["PCI"],
+    "vram": "1 MB - 2 MB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "OPTi's primary desktop 2D PCI graphics chip integrating a true-color RAMDAC, clock synthesizer, hardware cursor, and 24-bit fixed-function GUI acceleration (BitBLT, polygon fill, color expansion)."
+  }
+]

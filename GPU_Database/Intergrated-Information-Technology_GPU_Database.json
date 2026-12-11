@@ -1,0 +1,50 @@
+[
+{
+  "id": "iit-agx010",
+  "brand": "Integrated Information Technology",
+  "name": "IIT AGX010",
+  "chipset": "AGX010",
+  "releaseYear": 1992,
+  "bus": ["ISA 16-bit"],
+  "vram": "1 MB VRAM",
+  "coreClockMHz": null,
+  "status": "Discontinued",
+  "notes": "Integrated Information Technology's first graphics accelerator chip, based on reverse-engineered IBM XGA-2 (Extended Graphics Array) architecture for 2D Windows GUI acceleration."
+},
+{
+  "id": "iit-agx014",
+  "brand": "Integrated Information Technology",
+  "name": "IIT AGX014",
+  "chipset": "AGX014",
+  "releaseYear": 1993,
+  "bus": ["ISA 16-bit", "VESA Local Bus"],
+  "vram": "1 MB - 2 MB VRAM",
+  "coreClockMHz": null,
+  "status": "Discontinued",
+  "notes": "Updated 2D Windows accelerator chip adding VESA Local Bus (VLB) support alongside ISA, delivering faster bit-block transfers (BitBLT) and higher resolutions under an XGA-compatible architecture."
+},
+{
+  "id": "iit-agx015",
+  "brand": "Integrated Information Technology",
+  "name": "IIT AGX015",
+  "chipset": "AGX015",
+  "releaseYear": 1993,
+  "bus": ["ISA 16-bit", "VESA Local Bus"],
+  "vram": "1 MB - 2 MB VRAM",
+  "coreClockMHz": null,
+  "status": "Discontinued",
+  "notes": "Enhanced revision of the AGX014 2D GUI accelerator featuring improved memory bandwidth utilization, hardware cursor support, and wider third-party board adoption (such as Hercules Graphite cards)."
+},
+{
+  "id": "iit-agx016",
+  "brand": "Integrated Information Technology",
+  "name": "IIT AGX016",
+  "chipset": "AGX016",
+  "releaseYear": 1994,
+  "bus": ["VESA Local Bus", "PCI"],
+  "vram": "1 MB - 2 MB VRAM / DRAM",
+  "coreClockMHz": null,
+  "status": "Discontinued",
+  "notes": "Integrated Information Technology's final graphics accelerator chip, adding native PCI bus support and DRAM compatibility alongside VRAM to lower board manufacturing costs before IIT exited the graphics market."
+}
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "chromatic-mpact-r3000",
+    "brand": "Chromatic Research",
+    "name": "Mpact! R/3000 (M1)",
+    "chipset": "Mpact! R/3000",
+    "releaseYear": 1996,
+    "bus": ["PCI"],
+    "vram": "2 MB – 4 MB RDRAM",
+    "coreClockMHz": 62.5,
+    "status": "Discontinued",
+    "notes": "First-generation programmable VLIW/SIMD media processor built on a 0.5-micron process using 9-bit bytes, a single Rambus channel, and software Mediaware modules for 2D/3D graphics, MPEG-2 video, audio, and DSVD modem functions."
+  },
+  {
+    "id": "chromatic-mpact-r3600",
+    "brand": "Chromatic Research",
+    "name": "Mpact! R/3600",
+    "chipset": "Mpact! R/3600",
+    "releaseYear": 1996,
+    "bus": ["PCI"],
+    "vram": "2 MB – 4 MB RDRAM",
+    "coreClockMHz": 75,
+    "status": "Discontinued",
+    "notes": "Higher-clocked 0.35-micron shrink of the original Mpact! processor delivering 3.6 billion operations per second (BOPS), improved DVD playback acceleration, and Direct3D support."
+  },
+  {
+    "id": "chromatic-mpact-2-r6000",
+    "brand": "Chromatic Research",
+    "name": "Mpact 2 R/6000 (M2)",
+    "chipset": "Mpact 2 (LGMP5600)",
+    "releaseYear": 1997,
+    "bus": ["PCI", "AGP 1x"],
+    "vram": "4 MB – 8 MB RDRAM",
+    "coreClockMHz": 125,
+    "status": "Discontinued",
+    "notes": "Second-generation media processor adding a dedicated 35-stage 3D polygon rendering pipeline, a 2 KB texture cache, an integrated 230 MHz RAMDAC, and dual RDRAM channels; later famously repurposed as the DSP engine on Universal Audio UAD-1 cards."
+  },
+  {
+    "id": "chromatic-mpact-3",
+    "brand": "Chromatic Research",
+    "name": "Mpact 3 (M3)",
+    "chipset": "Mpact 3",
+    "releaseYear": 1998,
+    "bus": ["AGP 2x"],
+    "vram": "8 MB – 16 MB RDRAM",
+    "coreClockMHz": 150,
+    "status": "Discontinued",
+    "notes": "Unreleased third-generation multimedia and 3D processor cancelled in July 1998 prior to ATI Technologies' acquisition of Chromatic Research."
+  }
+]

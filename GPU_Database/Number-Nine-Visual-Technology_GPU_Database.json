@@ -1,0 +1,50 @@
+[
+  {
+    "id": "number-nine-imagine-128",
+    "brand": "Number Nine",
+    "name": "Imagine 128",
+    "chipset": "Blackbird",
+    "releaseYear": 1994,
+    "bus": ["PCI"],
+    "vram": "4 MB - 8 MB VRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "First consumer 128-bit graphics chip; built for high-end 2D CAD and Windows work with almost no 3D acceleration."
+  },
+  {
+    "id": "number-nine-imagine-128-series-2",
+    "brand": "Number Nine",
+    "name": "Imagine 128-II",
+    "chipset": "Silver Hammer",
+    "releaseYear": 1995,
+    "bus": ["PCI"],
+    "vram": "4 MB - 8 MB VRAM / up to 32 MB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Second-generation 128-bit design adding Gouraud shading, 32-bit Z-buffering, and a wider video engine."
+  },
+  {
+    "id": "number-nine-ticket-to-ride",
+    "brand": "Number Nine",
+    "name": "Revolution 3D",
+    "chipset": "T2R (Ticket to Ride)",
+    "releaseYear": 1997,
+    "bus": ["PCI", "AGP 1x"],
+    "vram": "4 MB - 8 MB WRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Third-generation chip adding a floating-point 3D setup engine, mip-mapping, and perspective-corrected textures."
+  },
+  {
+    "id": "number-nine-ticket-to-ride-iv",
+    "brand": "Number Nine",
+    "name": "Revolution IV",
+    "chipset": "T2R4 (Ticket to Ride IV)",
+    "releaseYear": 1998,
+    "bus": ["PCI", "AGP 2x"],
+    "vram": "16 MB - 32 MB SDRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Final proprietary chip integrating a 250 MHz DAC, trilinear filtering, and an OpenLDI flat-panel variant (Revolution IV-FP)."
+  }
+]

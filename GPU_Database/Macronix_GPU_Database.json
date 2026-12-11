@@ -1,0 +1,62 @@
+[
+  {
+    "id": "macronix-mx86000",
+    "brand": "Macronix",
+    "name": "Macronix MX86000",
+    "chipset": "MX86000",
+    "releaseYear": 1992,
+    "bus": ["ISA 16-bit"],
+    "vram": "256 KB - 1 MB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Macronix's first entry-level SVGA graphics chipset, designed for budget PC systems with basic 2D display support."
+  },
+  {
+    "id": "macronix-mx86010",
+    "brand": "Macronix",
+    "name": "Macronix MX86010",
+    "chipset": "MX86010",
+    "releaseYear": 1993,
+    "bus": ["ISA 16-bit", "VESA Local Bus"],
+    "vram": "512 KB - 1 MB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Budget SVGA controller adding VESA Local Bus support and basic 2D Windows acceleration features over the MX86000."
+  },
+  {
+    "id": "macronix-mx86200",
+    "brand": "Macronix",
+    "name": "Macronix MX86200",
+    "chipset": "MX86200",
+    "releaseYear": 1995,
+    "bus": ["PCI"],
+    "vram": "1 MB - 2 MB EDO DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "64-bit 2D GUI and video accelerator featuring hardware video scaling, color space conversion, and a built-in RAMDAC."
+  },
+  {
+    "id": "macronix-mx86250",
+    "brand": "Macronix",
+    "name": "Macronix MX86250",
+    "chipset": "MX86250",
+    "releaseYear": 1997,
+    "bus": ["PCI"],
+    "vram": "2 MB - 4 MB EDO DRAM / SGRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Integrated 64-bit 2D/3D graphics and multimedia accelerator targeting mainstream OEM desktops with basic Direct3D support."
+  },
+  {
+    "id": "macronix-mx86251",
+    "brand": "Macronix",
+    "name": "Macronix MX86251",
+    "chipset": "MX86251",
+    "releaseYear": 1998,
+    "bus": ["PCI", "AGP 1x"],
+    "vram": "4 MB - 8 MB SGRAM / SDRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Macronix's final graphics processor, upgrading the MX86250 with AGP interface support, improved 3D rendering, and hardware DVD motion compensation before Macronix exited the GPU market."
+  }
+]

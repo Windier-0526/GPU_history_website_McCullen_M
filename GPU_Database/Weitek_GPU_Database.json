@@ -1,0 +1,86 @@
+[
+  {
+    "id": "weitek-wtl-8720",
+    "brand": "Weitek",
+    "name": "WTL 8720",
+    "chipset": "WTL 8720 (8720 Color Graphics Accelerator)",
+    "releaseYear": 1987,
+    "bus": ["Custom Workstation Bus"],
+    "vram": "1 MB - 4 MB VRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "High-speed 2D/3D rasterization and color graphics accelerator ASIC developed for UNIX engineering workstations (such as Sun-3/4 and Tektronix systems) alongside Weitek's 8701 floating-point geometry processor."
+  },
+  {
+    "id": "weitek-videopower-5086",
+    "brand": "Weitek",
+    "name": "VideoPower 5086",
+    "chipset": "W5086 (VideoPower 5086)",
+    "releaseYear": 1991,
+    "bus": ["ISA"],
+    "vram": "256 KB - 1 MB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Entry-level PC Super VGA (SVGA) controller supporting resolutions up to 1024x768 and designed both for standalone budget ISA cards and as a VGA companion controller."
+  },
+  {
+    "id": "weitek-videopower-5186",
+    "brand": "Weitek",
+    "name": "VideoPower 5186",
+    "chipset": "W5186 (VideoPower 5186)",
+    "releaseYear": 1992,
+    "bus": ["ISA", "VLB"],
+    "vram": "512 KB - 1 MB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "SVGA controller with a 32-bit internal architecture and basic Windows BitBLT/line acceleration; widely paired on VLB boards with the Weitek Power 9000 to supply legacy VGA compatibility."
+  },
+  {
+    "id": "weitek-videopower-5286",
+    "brand": "Weitek",
+    "name": "VideoPower 5286",
+    "chipset": "W5286 (VideoPower 5286)",
+    "releaseYear": 1993,
+    "bus": ["ISA", "VLB", "PCI"],
+    "vram": "512 KB - 2 MB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Upgraded VideoPower GUI/SVGA accelerator featuring faster 32-bit DRAM access and enhanced Windows acceleration; used both on standalone budget cards and as the VGA companion to the Power 9000."
+  },
+  {
+    "id": "weitek-power-9000",
+    "brand": "Weitek",
+    "name": "Power 9000",
+    "chipset": "P9000 (Power 9000)",
+    "releaseYear": 1992,
+    "bus": ["VLB", "PCI"],
+    "vram": "2 MB - 4 MB VRAM",
+    "coreClockMHz": 33,
+    "status": "Discontinued",
+    "notes": "High-end 32-bit Windows GUI workstation accelerator derived from Weitek's Sun SPARC frame-buffer architecture; lacked an integrated VGA core (requiring a companion VGA chip like the Weitek 5186/5286 or Oak OTI087X) and used the P9001 bridge chip for PCI cards such as the Diamond Viper PCI."
+  },
+  {
+    "id": "weitek-power-9100",
+    "brand": "Weitek",
+    "name": "Power 9100",
+    "chipset": "P9100 (Power 9100)",
+    "releaseYear": 1994,
+    "bus": ["VLB", "PCI"],
+    "vram": "2 MB - 4 MB VRAM",
+    "coreClockMHz": 50,
+    "status": "Discontinued",
+    "notes": "Single-chip 800 nm successor to the Power 9000 that raised the core clock to 50 MHz and integrated a full VGA core alongside native PCI and VLB interfaces; powered cards like the Diamond Viper SE and Viper Pro Video."
+  },
+  {
+    "id": "weitek-power-9130",
+    "brand": "Weitek",
+    "name": "Power 9130",
+    "chipset": "P9130 (Video Power Coprocessor)",
+    "releaseYear": 1994,
+    "bus": ["VLB", "PCI"],
+    "vram": "Shared with P9100 (2 MB - 4 MB VRAM)",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Dedicated hardware motion-video scaling and YUV-to-RGB color-space conversion coprocessor paired with the Power 9100 on multimedia boards like the Diamond Viper Pro Video to accelerate full-screen video playback up to 1280x1024 at 30 fps."
+  }
+]

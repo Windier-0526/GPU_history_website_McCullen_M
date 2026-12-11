@@ -1,0 +1,86 @@
+[
+  {
+    "id": "powervr-nec-midas3",
+    "brand": "PowerVR (VideoLogic / NEC)",
+    "name": "Midas 3",
+    "chipset": "Midas 3 (ISP Sabre + TSP TexAS)",
+    "releaseYear": 1996,
+    "bus": ["PCI"],
+    "vram": "1 MB SDRAM + 1 MB FPM DRAM",
+    "coreClockMHz": 66,
+    "status": "Discontinued",
+    "notes": "Three-chip 3D-only add-in card bundled exclusively in select Compaq Presario OEM desktops; renders via tile-based deferred rendering directly into the primary 2D card's framebuffer."
+  },
+  {
+    "id": "powervr-nec-pcx1",
+    "brand": "PowerVR (VideoLogic / NEC)",
+    "name": "PCX1",
+    "chipset": "PCX1 (Midas 4)",
+    "releaseYear": 1996,
+    "bus": ["PCI"],
+    "vram": "4 MB SDRAM",
+    "coreClockMHz": 60,
+    "status": "Discontinued",
+    "notes": "Single-chip integration of the Midas 3 architecture on a 0.50 µm process; retailed primarily as the VideoLogic Apocalypse 3D add-in board."
+  },
+  {
+    "id": "powervr-nec-pcx2",
+    "brand": "PowerVR (VideoLogic / NEC)",
+    "name": "PCX2",
+    "chipset": "PCX2 (Midas 5)",
+    "releaseYear": 1997,
+    "bus": ["PCI"],
+    "vram": "4 MB SDRAM",
+    "coreClockMHz": 66,
+    "status": "Discontinued",
+    "notes": "0.35 µm die shrink of PCX1 adding hardware bilinear filtering and improved driver offloading; used in the VideoLogic Apocalypse 3Dx, Apocalypse 5D, and Matrox m3D."
+  },
+  {
+    "id": "powervr-nec-neon250",
+    "brand": "PowerVR (VideoLogic / NEC)",
+    "name": "Neon 250",
+    "chipset": "PowerVR2 250 (CLX2PC)",
+    "releaseYear": 1999,
+    "bus": ["AGP 2x", "PCI"],
+    "vram": "32 MB SDRAM",
+    "coreClockMHz": 125,
+    "status": "Discontinued",
+    "notes": "PC desktop derivative of the Sega Dreamcast's CLX2 GPU featuring a single-pipeline tile-based deferred renderer with integrated 2D acceleration; retailed as the VideoLogic Neon 250."
+  },
+  {
+    "id": "powervr-st-kyro",
+    "brand": "PowerVR (Imagination Technologies / STMicroelectronics)",
+    "name": "Kyro",
+    "chipset": "STG4000",
+    "releaseYear": 2000,
+    "bus": ["AGP 2x", "AGP 4x", "PCI"],
+    "vram": "32 MB - 64 MB SDRAM",
+    "coreClockMHz": 115,
+    "status": "Discontinued",
+    "notes": "2-pipeline, 2-TMU tile-based deferred renderer built on a 0.25 µm process; lacked hardware T&L and relied on high internal precision (32-bit rendering) and hidden surface removal to compete with GeForce 2 MX and Radeon SDR."
+  },
+  {
+    "id": "powervr-st-kyro2",
+    "brand": "PowerVR (Imagination Technologies / STMicroelectronics)",
+    "name": "Kyro II",
+    "chipset": "STG4500",
+    "releaseYear": 2001,
+    "bus": ["AGP 2x", "AGP 4x", "PCI"],
+    "vram": "32 MB - 64 MB SDRAM",
+    "coreClockMHz": 175,
+    "status": "Discontinued",
+    "notes": "0.18 µm die shrink of the STG4000 with higher core/memory clocks; gained significant popularity in Hercules 3D Prophet 4500 cards for outperforming GeForce 2 GTS in high-resolution non-T&L workloads."
+  },
+  {
+    "id": "powervr-st-kyro2se",
+    "brand": "PowerVR (Imagination Technologies / STMicroelectronics)",
+    "name": "Kyro II SE",
+    "chipset": "STG4800",
+    "releaseYear": 2002,
+    "bus": ["AGP 4x"],
+    "vram": "64 MB SDRAM",
+    "coreClockMHz": 200,
+    "status": "Discontinued",
+    "notes": "Higher-clocked revision of the Kyro II adding EnT&L (software-emulated Transform & Lighting via driver optimization) and a 200 MHz core/memory clock; saw very limited retail availability before STMicroelectronics exited the graphics market."
+  }
+]

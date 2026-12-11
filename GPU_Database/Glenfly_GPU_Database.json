@@ -1,0 +1,86 @@
+[
+  {
+    "id": "glenfly-arise-gt10c0",
+    "brand": "Glenfly",
+    "name": "Glenfly Arise-GT10C0",
+    "chipset": "Arise-GT10C0",
+    "releaseYear": 2022,
+    "bus": ["PCIe 3.0 x8"],
+    "vram": "2 GB - 4 GB DDR4 (Up to 24 GB Max Chip Support)",
+    "coreClockMHz": 1000,
+    "status": "Active",
+    "notes": "Glenfly's first discrete desktop graphics card built on a 28nm process and 2nd-gen HMUA 2.0 architecture; features 1.5 TFLOPS FP32, DirectX 11, OpenGL 4.5, OpenCL 1.2, and 50W TDP for domestic Chinese workstations and CAD."
+  },
+  {
+    "id": "glenfly-arise-1020",
+    "brand": "Glenfly",
+    "name": "Glenfly Arise1020",
+    "chipset": "Arise1020",
+    "releaseYear": 2023,
+    "bus": ["PCIe 3.0 x8"],
+    "vram": "2 GB DDR4 (Up to 8 GB Max Chip Support)",
+    "coreClockMHz": 1000,
+    "status": "Active",
+    "notes": "Entry-level half-height, 25W low-power office GPU on 28nm HMUA 2.0 with a 64-bit DDR4 interface, 9.12 GPixel/s fillrate, and hardware H.264/HEVC 4K decoding."
+  },
+  {
+    "id": "glenfly-arrow-series",
+    "brand": "Glenfly",
+    "name": "Glenfly Arrow Series (YouChao / HMUA 1.0)",
+    "chipset": "Arrow (HMUA 1.0 IP)",
+    "releaseYear": 2021,
+    "bus": ["Integrated"],
+    "vram": "Shared System Memory",
+    "coreClockMHz": null,
+    "status": "Active",
+    "notes": "1st-generation Glenfly HMUA 1.0 integrated GPU architecture featuring an IMR rendering pipeline and SIMD+VLIW parallel compute array; integrated into Zhaoxin x86 processors (such as the KX-6000G) and embedded platforms."
+  },
+  {
+    "id": "glenfly-arise-2030",
+    "brand": "Glenfly",
+    "name": "Glenfly Arise2030",
+    "chipset": "Arise2030",
+    "releaseYear": 2024,
+    "bus": ["PCIe 3.0 x8"],
+    "vram": "4 GB - 16 GB DDR4",
+    "coreClockMHz": 1300,
+    "status": "Active",
+    "notes": "Half-height, short-profile 2nd-gen discrete office/AI-PC GPU built on 28nm HMUA 3.0 (LuBan) with SIMT 2.0 + NPU heterogeneous compute; features a 128-bit memory bus (up to 51.2 GB/s), DirectX 12, OpenGL 4.5, OpenCL 3.0, and 8K HEVC decoding."
+  },
+  {
+    "id": "glenfly-arise-2050",
+    "brand": "Glenfly",
+    "name": "Glenfly Arise2050",
+    "chipset": "Arise2050",
+    "releaseYear": 2025,
+    "bus": ["PCIe 3.0 x8"],
+    "vram": "Up to 16 GB DDR4",
+    "coreClockMHz": 1300,
+    "status": "Active",
+    "notes": "Higher-tier LuBan (HMUA 3.0) discrete desktop/workstation GPU featuring a 64-bit/128-bit DDR4 interface, hardware virtualization, DirectX 12, OpenCL 3.0, and local LLM/edge AI inference acceleration."
+  },
+  {
+    "id": "glenfly-arise-3060",
+    "brand": "Glenfly",
+    "name": "Glenfly Arise3060 (Arise30 Series)",
+    "chipset": "Arise3060 (HMUA 4.0 / MoDi)",
+    "releaseYear": 2026,
+    "bus": ["PCIe"],
+    "vram": "Undisclosed",
+    "coreClockMHz": null,
+    "status": "Active",
+    "notes": "Next-generation HMUA 4.0 ('MoDi') discrete graphics and AI inference GPU introducing DirectX 12 Ultimate support, dedicated Matrix Cores, Matrix Memory Fabric, and the HUCA 2.0 compute stack."
+  },
+  {
+    "id": "glenfly-artisan-2000",
+    "brand": "Glenfly",
+    "name": "Glenfly Artisan Series (Artisan 2000)",
+    "chipset": "Artisan (HMUA 4.0 / MoDi)",
+    "releaseYear": 2026,
+    "bus": ["PCIe"],
+    "vram": "Undisclosed",
+    "coreClockMHz": null,
+    "status": "Active",
+    "notes": "Workstation and server-oriented HMUA 4.0 compute accelerator line built alongside the Arise30 series for private-domain LLM training, high-performance inference, and multi-agent scheduling."
+  }
+]

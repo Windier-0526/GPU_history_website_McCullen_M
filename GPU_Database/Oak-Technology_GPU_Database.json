@@ -1,0 +1,122 @@
+[
+  {
+    "id": "oak-technology-oti-037c",
+    "brand": "Oak Technology",
+    "name": "OTI-037C (Suntra)",
+    "chipset": "OTI-037C",
+    "releaseYear": 1988,
+    "bus": ["ISA 8-bit", "ISA 16-bit"],
+    "vram": "256 KB - 512 KB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Early Super VGA controller codenamed 'Suntra'. Accesses VGA BIOS extensions over 16-bit ISA using dual odd/even ROM chips while operating the video controller over an 8-bit data path."
+  },
+  {
+    "id": "oak-technology-oti-067",
+    "brand": "Oak Technology",
+    "name": "OTI-067 (OTIVGA)",
+    "chipset": "OTI-067",
+    "releaseYear": 1990,
+    "bus": ["ISA 16-bit"],
+    "vram": "256 KB - 512 KB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Full 16-bit SVGA chipset supporting resolutions up to 1024x768. Often paired with both 9-pin digital TTL and 15-pin analog VGA outputs for backwards compatibility with Hercules, CGA, and EGA."
+  },
+  {
+    "id": "oak-technology-oti-077",
+    "brand": "Oak Technology",
+    "name": "OTI-077 (OTIVGA)",
+    "chipset": "OTI-077",
+    "releaseYear": 1991,
+    "bus": ["ISA 16-bit"],
+    "vram": "256 KB - 1 MB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Enhanced SVGA controller expanding memory support up to 1 MB and adding higher refresh rates and 24-bit true-color modes at lower resolutions."
+  },
+  {
+    "id": "oak-technology-oti-087",
+    "brand": "Oak Technology",
+    "name": "OTI-087",
+    "chipset": "OTI-087",
+    "releaseYear": 1993,
+    "bus": ["ISA 16-bit", "VLB"],
+    "vram": "512 KB - 2 MB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "First Oak chipset featuring a 32-bit internal memory interface, built-in memory cache, and basic GUI acceleration for Windows 3.1."
+  },
+  {
+    "id": "oak-technology-oti-087x",
+    "brand": "Oak Technology",
+    "name": "OTI-087X",
+    "chipset": "OTI-087X",
+    "releaseYear": 1993,
+    "bus": ["ISA 16-bit", "VLB"],
+    "vram": "512 KB - 2 MB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Updated OTI-087 adding a hardware mouse cursor sprite. Frequently used as a companion VGA compatibility controller alongside Weitek Power 9000 accelerators (such as the Diamond Viper VLB)."
+  },
+  {
+    "id": "oak-technology-oti-64105",
+    "brand": "Oak Technology",
+    "name": "Spitfire (OTI-64105)",
+    "chipset": "OTI-64105",
+    "releaseYear": 1994,
+    "bus": ["ISA 16-bit", "VLB", "PCI"],
+    "vram": "1 MB - 2 MB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Entry 64-bit GUI accelerator featuring a 64-bit DRAM memory interface, BitBLT hardware acceleration, and support for external RAMDACs."
+  },
+  {
+    "id": "oak-technology-oti-64107",
+    "brand": "Oak Technology",
+    "name": "Spitfire (OTI-64107)",
+    "chipset": "OTI-64107",
+    "releaseYear": 1994,
+    "bus": ["VLB", "PCI"],
+    "vram": "1 MB - 2 MB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Mainstream variant of the 64-bit Spitfire 2D accelerator family offering improved GUI throughput and broader VESA local bus and PCI board adoption."
+  },
+  {
+    "id": "oak-technology-oti-64111",
+    "brand": "Oak Technology",
+    "name": "Spitfire (OTI-64111)",
+    "chipset": "OTI-64111",
+    "releaseYear": 1995,
+    "bus": ["PCI"],
+    "vram": "1 MB - 4 MB DRAM / EDO DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Enhanced Spitfire revision integrating an on-chip 135 MHz RAMDAC, dual-clock synthesizer, and EDO DRAM support to lower board manufacturing costs."
+  },
+  {
+    "id": "oak-technology-oti-64217",
+    "brand": "Oak Technology",
+    "name": "Eon (OTI-64217)",
+    "chipset": "OTI-64217",
+    "releaseYear": 1996,
+    "bus": ["PCI"],
+    "vram": "2 MB - 4 MB EDO DRAM / SGRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "64-bit multimedia accelerator adding SGRAM support, hardware video scaling/playback (ActiveMovie), and a dedicated data pipe for host-assisted Direct3D rendering."
+  },
+  {
+    "id": "oak-technology-oti-64317",
+    "brand": "Oak Technology",
+    "name": "Warp 5 (OTI-64317)",
+    "chipset": "OTI-64317",
+    "releaseYear": 1997,
+    "bus": ["PCI"],
+    "vram": "2 MB - 4 MB EDO DRAM / SGRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Oak Technology's final graphics processor and only full 3D accelerator. Pin-compatible with the OTI-64217, it featured an ambitious tile-based deferred renderer (TBDR) with hardware trilinear mip-mapping and anti-aliasing."
+  }
+]

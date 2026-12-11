@@ -1,0 +1,50 @@
+ [
+ {
+    "id": "3dfx-velocity-200",
+    "brand": "3dfx Interactive",
+    "name": "Velocity 200",
+    "chipset": "Avenger",
+    "releaseYear": 1999,
+    "bus": ["AGP 2x"],
+    "vram": "16 MB SDRAM",
+    "coreClockMHz": 143,
+    "status": "Unreleased Prototype",
+    "notes": "Cancelled OEM card similar to the Voodoo3 2000; surviving boards were often flashed as Compaq Voodoo3 1000 cards."
+  },
+  {
+    "id": "3dfx-voodoo4-4000",
+    "brand": "3dfx Interactive",
+    "name": "Voodoo4 4000",
+    "chipset": "VSA-100",
+    "releaseYear": 2000,
+    "bus": ["AGP 4x"],
+    "vram": "16 MB SDRAM",
+    "coreClockMHz": 166,
+    "status": "Unreleased Prototype",
+    "notes": "Cancelled entry-level VSA-100 card; dropped because 16 MB was no longer competitive in 2000."
+  },
+  {
+    "id": "3dfx-voodoo5-5000",
+    "brand": "3dfx Interactive",
+    "name": "Voodoo5 5000",
+    "chipset": "Dual VSA-100",
+    "releaseYear": 2000,
+    "bus": ["PCI", "AGP 4x"],
+    "vram": "32 MB SDRAM (16 MB per chip)",
+    "coreClockMHz": 166,
+    "status": "Unreleased Prototype",
+    "notes": "Cancelled lower-memory twin of the Voodoo5 5500 that lacked an external Molex power connector."
+  },
+  {
+    "id": "3dfx-spectre-2000-3000",
+    "brand": "3dfx Interactive",
+    "name": "Spectre 2000 / 3000",
+    "chipset": "Rampage + Sage T&L",
+    "releaseYear": 2001,
+    "bus": ["AGP 4x"],
+    "vram": "64 MB / 128 MB DDR",
+    "coreClockMHz": 200,
+    "status": "Unreleased Prototype",
+    "notes": "Planned multi-chip flagship lineup pairing Rampage GPUs with the external Sage hardware T&L coprocessor."
+  }
+]

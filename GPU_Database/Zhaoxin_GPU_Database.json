@@ -1,0 +1,110 @@
+[
+  {
+    "id": "zhaoxin-ji-rui-3000",
+    "brand": "Zhaoxin / Glenfly Technology",
+    "name": "Ji Rui 3000 (极瑞3000)",
+    "chipset": "Ji Rui 3000 (28 nm prototype)",
+    "releaseYear": 2021,
+    "bus": ["PCIe 3.0 x16"],
+    "vram": "2 GB DDR4",
+    "coreClockMHz": null,
+    "status": "Cancelled",
+    "notes": "Zhaoxin's early 70W-class 28 nm discrete GPU prototype developed with subsidiary Glenfly Technology and shown running Unigine Heaven in mid-2021; reportedly cancelled as a standalone Zhaoxin-branded retail product in favor of Glenfly's Arise lineup."
+  },
+  {
+    "id": "zhaoxin-glenfly-arise-1020",
+    "brand": "Zhaoxin / Glenfly Technology",
+    "name": "Glenfly Arise 1020",
+    "chipset": "Arise 1020",
+    "releaseYear": 2022,
+    "bus": ["PCIe 3.0 x8"],
+    "vram": "2 GB DDR4",
+    "coreClockMHz": 608,
+    "status": "Discontinued",
+    "notes": "Entry-level 28 nm low-profile discrete GPU derived from Zhaoxin/S3 Graphics IP with 4 compute units (256 shaders), a 64-bit DDR4 interface, under-50W TDP, DirectX 11 / OpenGL 4.5 support, and H.265/H.264 hardware video encode/decode for domestic Chinese government and office PCs."
+  },
+  {
+    "id": "zhaoxin-glenfly-arise-gt-10c0",
+    "brand": "Zhaoxin / Glenfly Technology",
+    "name": "Glenfly Arise-GT-10C0",
+    "chipset": "Arise GT-10C0",
+    "releaseYear": 2022,
+    "bus": ["PCIe 3.0 x8"],
+    "vram": "2 GB - 4 GB DDR4",
+    "coreClockMHz": 500,
+    "status": "Discontinued",
+    "notes": "28 nm single-slot half-height discrete graphics card developed by Zhaoxin spin-off Glenfly Technology, rated at 1.5 TFLOPS FP32 (500 MHz core, 1000 MHz shader), 64-bit or 128-bit DDR4 at 1200 MHz, ~45–50W TDP, and DirectX 11 / OpenGL 4.5 / OpenCL 1.2 support across x86, Loongson, and ARM platforms."
+  },
+  {
+    "id": "zhaoxin-glenfly-arise-1040",
+    "brand": "Zhaoxin / Glenfly Technology",
+    "name": "Glenfly Arise 1040",
+    "chipset": "Arise 1040",
+    "releaseYear": 2023,
+    "bus": ["PCIe 3.0 x8"],
+    "vram": "4 GB DDR4",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Higher-tier Arise 10-series OEM/commercial variant pairing the 28 nm Arise architecture with 4 GB of DDR4 on a 128-bit interface and multi-display outputs for domestic enterprise workstations."
+  },
+  {
+    "id": "zhaoxin-glenfly-arise-1010",
+    "brand": "Zhaoxin / Glenfly Technology",
+    "name": "Glenfly Arise 1010",
+    "chipset": "Arise 1010 (PCI ID 6766:3D04)",
+    "releaseYear": 2022,
+    "bus": ["PCIe 3.0 x8"],
+    "vram": "2 GB DDR4",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Ultra-entry-level 28 nm Arise 10-series discrete display and office graphics card for low-power domestic PCs."
+  },
+  {
+    "id": "zhaoxin-glenfly-arise-10d0",
+    "brand": "Zhaoxin / Glenfly Technology",
+    "name": "Glenfly Arise 10D0",
+    "chipset": "Arise 10D0 (PCI ID 6766:3D0E)",
+    "releaseYear": 2023,
+    "bus": ["PCIe 3.0 x8"],
+    "vram": "2 GB - 4 GB DDR4",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Commercial OEM revision of the first-generation 28 nm Arise 10-series discrete graphics processor."
+  },
+  {
+    "id": "zhaoxin-glenfly-arise-2020",
+    "brand": "Zhaoxin / Glenfly Technology",
+    "name": "Glenfly Arise 2020",
+    "chipset": "Arise 2020 / Arise 2020C (PCI ID 6766:3D08 / 3D09)",
+    "releaseYear": 2024,
+    "bus": ["PCIe 3.0 x8"],
+    "vram": "2 GB - 4 GB DDR4",
+    "coreClockMHz": null,
+    "status": "Active",
+    "notes": "Entry-level second-generation 28 nm discrete GPU based on Glenfly's iterated HMUA architecture and HUCA software stack for domestic office terminals and everyday display workloads."
+  },
+  {
+    "id": "zhaoxin-glenfly-arise-2030",
+    "brand": "Zhaoxin / Glenfly Technology",
+    "name": "Glenfly Arise 2030",
+    "chipset": "Arise 2030 (PCI ID 6766:3D07)",
+    "releaseYear": 2024,
+    "bus": ["PCIe 3.0 x8"],
+    "vram": "4 GB - 8 GB DDR4 / LPDDR4X",
+    "coreClockMHz": null,
+    "status": "Active",
+    "notes": "Mainstream second-generation 28 nm discrete graphics card built on the HMUA architecture, delivering a 30% PPA (performance, power, and area) improvement over Arise 10-series for graphics rendering, media processing, and on-device local LLM/AI-assisted office workloads."
+  },
+  {
+    "id": "zhaoxin-glenfly-arise-2050",
+    "brand": "Zhaoxin / Glenfly Technology",
+    "name": "Glenfly Arise 2050",
+    "chipset": "Arise 2050 (PCI ID 6766:3D05)",
+    "releaseYear": 2025,
+    "bus": ["PCIe 3.0 x16"],
+    "vram": "8 GB - 16 GB GDDR6",
+    "coreClockMHz": null,
+    "status": "Active",
+    "notes": "Higher-tier second-generation 28 nm HMUA discrete GPU positioned above the Arise 2030 for higher-throughput workstation graphics rendering, general-purpose computing, and local AI model deployment."
+  }
+]

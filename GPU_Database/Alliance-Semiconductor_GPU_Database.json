@@ -1,0 +1,123 @@
+[
+  {
+    "id": "alliance-promotion-3210",
+    "brand": "Alliance Semiconductor",
+    "name": "ProMotion 3210",
+    "chipset": "ProMotion 3210",
+    "releaseYear": 1994,
+    "bus": ["PCI", "VLB"],
+    "vram": "1 MB - 4 MB DRAM/VRAM",
+    "coreClockMHz": 40,
+    "status": "Released",
+    "notes": "Alliance's first graphics chip; a 32-bit Windows GUI accelerator with hardware MPEG-1 video scaling."
+  },
+  {
+    "id": "alliance-promotion-6410",
+    "brand": "Alliance Semiconductor",
+    "name": "ProMotion 6410",
+    "chipset": "ProMotion 6410",
+    "releaseYear": 1995,
+    "bus": ["PCI", "VLB"],
+    "vram": "1 MB - 4 MB DRAM",
+    "coreClockMHz": 50,
+    "status": "Released",
+    "notes": "Upgraded the ProMotion 3210 to a 64-bit GUI acceleration core for faster Windows 95 2D performance."
+  },
+  {
+    "id": "alliance-promotion-6422",
+    "brand": "Alliance Semiconductor",
+    "name": "ProMotion 6422",
+    "chipset": "ProMotion 6422",
+    "releaseYear": 1995,
+    "bus": ["PCI"],
+    "vram": "1 MB - 4 MB EDO DRAM",
+    "coreClockMHz": 50,
+    "status": "Released",
+    "notes": "64-bit 2D multimedia accelerator supporting EDO memory and improved full-motion video playback."
+  },
+  {
+    "id": "alliance-promotion-6424",
+    "brand": "Alliance Semiconductor",
+    "name": "ProMotion 6424",
+    "chipset": "ProMotion 6424",
+    "releaseYear": 1996,
+    "bus": ["PCI"],
+    "vram": "2 MB - 4 MB EDO DRAM",
+    "coreClockMHz": 60,
+    "status": "Released",
+    "notes": "Refined 64-bit 2D multimedia chip that laid the pin-compatible foundation for the AT24 family."
+  },
+  {
+    "id": "alliance-promotion-at24",
+    "brand": "Alliance Semiconductor",
+    "name": "ProMotion AT24",
+    "chipset": "ProMotion AT24",
+    "releaseYear": 1996,
+    "bus": ["PCI"],
+    "vram": "2 MB - 4 MB EDO DRAM",
+    "coreClockMHz": 60,
+    "status": "Released",
+    "notes": "128-bit 'Alliance Truecolor' 2D GUI and video accelerator featuring an integrated 175 MHz RAMDAC."
+  },
+  {
+    "id": "alliance-promotion-at25",
+    "brand": "Alliance Semiconductor",
+    "name": "ProMotion AT25",
+    "chipset": "ProMotion AT25",
+    "releaseYear": 1997,
+    "bus": ["PCI"],
+    "vram": "2 MB - 4 MB EDO DRAM",
+    "coreClockMHz": 60,
+    "status": "Released",
+    "notes": "2D multimedia chip featuring a dedicated 64-bit high-speed interface used to pair with 3dfx Voodoo Rush 3D accelerators."
+  },
+  {
+    "id": "alliance-promotion-at3d",
+    "brand": "Alliance Semiconductor",
+    "name": "ProMotion aT3D",
+    "chipset": "ProMotion aT3D",
+    "releaseYear": 1997,
+    "bus": ["PCI"],
+    "vram": "2 MB - 4 MB EDO DRAM",
+    "coreClockMHz": 60,
+    "status": "Released",
+    "notes": "Alliance's only released 2D/3D combo chip; used on late Voodoo Rush boards and standalone budget 3D cards, notorious for heavy texture warping and driver bugs."
+  },
+  {
+    "id": "alliance-promotion-at3d-plus-at4d",
+    "brand": "Alliance Semiconductor",
+    "name": "ProMotion AT3D+ / AT4D",
+    "chipset": "AT3D+ / AT4D",
+    "releaseYear": 1998,
+    "bus": ["AGP 1x", "AGP 2x"],
+    "vram": "4 MB - 8 MB SGRAM",
+    "coreClockMHz": 75,
+    "status": "Unreleased Prototype",
+    "notes": "Planned AGP 1x/2x successors to the aT3D with larger frame buffers; cancelled when Alliance exited graphics in summer 1998."
+  },
+  {
+    "id": "alliance-paladin",
+    "brand": "Alliance Semiconductor",
+    "name": "Paladin (ED2D / ED4D)",
+    "chipset": "Paladin",
+    "releaseYear": 1998,
+    "bus": ["PCI", "AGP 2x"],
+    "vram": "2 MB On-Die Embedded DRAM",
+    "coreClockMHz": 100,
+    "status": "Unreleased Prototype",
+    "notes": "Cancelled 128-bit 3D architecture featuring 2 MB of embedded DRAM directly on the GPU die."
+  },
+    {
+    "id": "alliance-ed3d",
+    "brand": "Alliance Semiconductor",
+    "name": "ProMotion ED3D",
+    "chipset": "ED3D",
+    "releaseYear": 1998,
+    "bus": ["AGP 2x"],
+    "vram": "On-Die Embedded DRAM",
+    "coreClockMHz": 85,
+    "status": "Unreleased Prototype",
+    "notes": "Demonstrated in early 1998 as Alliance's first embedded-DRAM 3D chip before being superseded by Paladin and cancelled."
+  }
+
+]

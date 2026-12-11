@@ -1,0 +1,62 @@
+[
+  {
+    "id": "rendition-verite-v1000",
+    "brand": "Rendition",
+    "name": "Verite V1000",
+    "chipset": "V1000-E / V1000L-P",
+    "releaseYear": 1996,
+    "bus": ["PCI"],
+    "vram": "4 MB EDO DRAM",
+    "coreClockMHz": 50,
+    "status": "Discontinued",
+    "notes": "Programmable RISC-based 2D/3D accelerator featuring an embedded MIPS-like scalar core alongside a dedicated pixel engine; famous for powering the native hardware-accelerated port vQuake and running in cards like the Creative 3D Blaster PCI and Sierra Screamin' 3D."
+  },
+  {
+    "id": "rendition-verite-v2100",
+    "brand": "Rendition",
+    "name": "Verite V2100",
+    "chipset": "V2100",
+    "releaseYear": 1997,
+    "bus": ["PCI", "AGP 1x"],
+    "vram": "4 MB SGRAM",
+    "coreClockMHz": 40,
+    "status": "Discontinued",
+    "notes": "Value-oriented single-cycle pixel engine revision of the Verite architecture on a 0.35 µm process; significantly improved 2D GUI acceleration and triangle setup performance over the V1000."
+  },
+  {
+    "id": "rendition-verite-v2200",
+    "brand": "Rendition",
+    "name": "Verite V2200",
+    "chipset": "V2200",
+    "releaseYear": 1997,
+    "bus": ["PCI", "AGP 1x", "AGP 2x"],
+    "vram": "4 MB - 8 MB SGRAM",
+    "coreClockMHz": 55,
+    "status": "Discontinued",
+    "notes": "Higher-clocked flagship variant of the second-generation Verite core with a 230 MHz integrated RAMDAC; used in boards such as the Hercules Thriller 3D, Diamond Stealth II S220, and Canopus Total3D 128V."
+  },
+  {
+    "id": "rendition-verite-v3300",
+    "brand": "Rendition",
+    "name": "Verite V3300 (RRedline)",
+    "chipset": "V3300",
+    "releaseYear": 1998,
+    "bus": ["AGP 2x", "PCI"],
+    "vram": "8 MB - 16 MB SDRAM / SGRAM",
+    "coreClockMHz": 125,
+    "status": "Canceled",
+    "notes": "Dual-pixel pipeline 128-bit 2D/3D accelerator with a 250 MHz RAMDAC and multi-texturing support; taped out with working engineering samples shown in 1998, but canceled after Micron Technology acquired Rendition in September 1998 and shifted focus to embedded DRAM."
+  },
+  {
+    "id": "rendition-verite-v4400e",
+    "brand": "Rendition (Micron Technology)",
+    "name": "Verite V4400E",
+    "chipset": "V4400E",
+    "releaseYear": 2000,
+    "bus": ["AGP 4x"],
+    "vram": "12 MB Embedded DRAM (eDRAM) + External Memory Support",
+    "coreClockMHz": null,
+    "status": "Canceled",
+    "notes": "Fourth-generation architecture integrating 12 MB of Micron's high-bandwidth embedded DRAM directly on-die alongside programmable pixel/vertex processing; canceled in 2000 as Micron exited the discrete PC graphics market."
+  }
+]

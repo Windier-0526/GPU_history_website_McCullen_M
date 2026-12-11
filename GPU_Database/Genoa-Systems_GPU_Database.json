@@ -1,0 +1,50 @@
+[
+  {
+    "id": "genoa-gn006001-a",
+    "brand": "Genoa Systems",
+    "name": "Genoa GN006001-A (SuperEGA)",
+    "chipset": "GN006001-A",
+    "releaseYear": 1987,
+    "bus": ["ISA"],
+    "vram": "256 KB DRAM",
+    "coreClockMHz": 26.8,
+    "status": "Discontinued",
+    "notes": "Genoa's proprietary Enhanced Graphics Adapter (EGA) controller supporting extended 800x600 and 640x480 modes; used on the SuperEGA HiRes (4850) and OEM Prisma EGAMAX cards."
+  },
+  {
+    "id": "genoa-gn006001-b",
+    "brand": "Genoa Systems",
+    "name": "Genoa GN006001-B (SuperEGA+)",
+    "chipset": "GN006001-B",
+    "releaseYear": 1988,
+    "bus": ["ISA"],
+    "vram": "256 KB DRAM",
+    "coreClockMHz": 26.8,
+    "status": "Discontinued",
+    "notes": "Updated revision of Genoa's proprietary SuperEGA controller powering the SuperEGA HiRes+ (Model 4880) with backwards compatibility for CGA, MDA, and Hercules."
+  },
+  {
+    "id": "genoa-gn007001-a",
+    "brand": "Genoa Systems",
+    "name": "Genoa GN007001-A (GVGA 8-bit)",
+    "chipset": "GN007001-A",
+    "releaseYear": 1989,
+    "bus": ["ISA"],
+    "vram": "256 KB - 512 KB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "First revision of Genoa's in-house Super VGA (GVGA) silicon used on the 8-bit ISA SuperVGA 6100; pioneered 70 Hz flicker-free refresh rates."
+  },
+  {
+    "id": "genoa-gn007001-b",
+    "brand": "Genoa Systems",
+    "name": "Genoa GN007001-B (GVGA 16-bit)",
+    "chipset": "GN007001-B",
+    "releaseYear": 1989,
+    "bus": ["ISA", "MCA"],
+    "vram": "256 KB - 512 KB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "16-bit bus revision of Genoa's proprietary GVGA chipset powering the SuperVGA 6200, 6300, 6400 (ISA), and 6600 (MCA); later served as the architectural basis for UMC's UM85C408."
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "bitboys-pyramid3d",
+    "brand": "BitBoys",
+    "name": "Pyramid3D (TR25202)",
+    "chipset": "TR25202",
+    "releaseYear": 1998,
+    "bus": ["PCI"],
+    "vram": "8 MB SDRAM",
+    "coreClockMHz": 100,
+    "status": "Discontinued",
+    "notes": "Unreleased prototype 3D accelerator developed with TriTech Microelectronics featuring early programmable pixel shader capabilities and VGA pass-through."
+  },
+  {
+    "id": "bitboys-glaze3d-1200",
+    "brand": "BitBoys",
+    "name": "Glaze3D 1200",
+    "chipset": "Glaze3D",
+    "releaseYear": 1999,
+    "bus": ["AGP 4x"],
+    "vram": "9 MB Embedded DRAM (eDRAM)",
+    "coreClockMHz": 150,
+    "status": "Discontinued",
+    "notes": "Unreleased single-chip desktop GPU designed around high-bandwidth on-die Infineon eDRAM and a 4-pixel rendering pipeline; cancelled after Infineon exited eDRAM production."
+  },
+  {
+    "id": "bitboys-glaze3d-2400",
+    "brand": "BitBoys",
+    "name": "Glaze3D 2400",
+    "chipset": "Dual Glaze3D",
+    "releaseYear": 1999,
+    "bus": ["AGP 4x"],
+    "vram": "18 MB Embedded DRAM (9 MB per GPU)",
+    "coreClockMHz": 150,
+    "status": "Discontinued",
+    "notes": "Unreleased dual-GPU configuration pairing two Glaze3D processors with 18 MB of combined embedded DRAM for doubled fillrate."
+  },
+  {
+    "id": "bitboys-glaze3d-4800",
+    "brand": "BitBoys",
+    "name": "Glaze3D 4800",
+    "chipset": "Quad Glaze3D",
+    "releaseYear": 1999,
+    "bus": ["AGP 4x"],
+    "vram": "36 MB Embedded DRAM (9 MB per GPU)",
+    "coreClockMHz": 150,
+    "status": "Discontinued",
+    "notes": "Unreleased quad-GPU enthusiast board design combining four Glaze3D cores and 36 MB of on-die eDRAM; never entered commercial production."
+  },
+  {
+    "id": "bitboys-avalanche3d",
+    "brand": "BitBoys",
+    "name": "Avalanche3D (Axe)",
+    "chipset": "Axe",
+    "releaseYear": 2001,
+    "bus": ["AGP 4x"],
+    "vram": "12 MB – 16 MB Embedded DRAM",
+    "coreClockMHz": 200,
+    "status": "Discontinued",
+    "notes": "Unreleased DirectX 8-class desktop GPU successor to Glaze3D utilizing Matrix-RAM embedded memory; abandoned as BitBoys pivoted to mobile graphics."
+  },
+  {
+    "id": "bitboys-hammer",
+    "brand": "BitBoys",
+    "name": "Hammer",
+    "chipset": "Hammer",
+    "releaseYear": 2002,
+    "bus": ["AGP 8x"],
+    "vram": "DDR SDRAM",
+    "coreClockMHz": 250,
+    "status": "Discontinued",
+    "notes": "Unshipped DirectX 9 desktop GPU architecture abandoned when BitBoys shifted exclusively to low-power mobile and handheld graphics IP."
+  },
+  {
+    "id": "bitboys-acceleon-g10",
+    "brand": "BitBoys",
+    "name": "Acceleon G10",
+    "chipset": "Acceleon G10",
+    "releaseYear": 2003,
+    "bus": ["Integrated"],
+    "vram": "Shared System Memory",
+    "coreClockMHz": 100,
+    "status": "Discontinued",
+    "notes": "Ultra-low-power 2D/3D mobile graphics IP core designed for feature phones and handhelds with OpenGL ES support."
+  },
+  {
+    "id": "bitboys-acceleon-g20",
+    "brand": "BitBoys",
+    "name": "Acceleon G20",
+    "chipset": "Acceleon G20",
+    "releaseYear": 2003,
+    "bus": ["Integrated"],
+    "vram": "Shared System Memory",
+    "coreClockMHz": 120,
+    "status": "Discontinued",
+    "notes": "Mid-tier mobile 3D graphics core supporting OpenGL ES 1.0, full-scene anti-aliasing, and hardware texture compression for smartphones."
+  },
+  {
+    "id": "bitboys-acceleon-g30",
+    "brand": "BitBoys",
+    "name": "Acceleon G30",
+    "chipset": "Acceleon G30",
+    "releaseYear": 2003,
+    "bus": ["Integrated"],
+    "vram": "Shared System Memory",
+    "coreClockMHz": 150,
+    "status": "Discontinued",
+    "notes": "High-end mobile 3D and vector graphics IP core featuring hardware Transform & Lighting (T&L) and OpenVG acceleration; later absorbed into ATI Imageon and Qualcomm Adreno."
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "neomagic-magicgraph-128",
+    "brand": "NeoMagic",
+    "name": "NeoMagic MagicGraph 128",
+    "chipset": "NM2070",
+    "releaseYear": 1995,
+    "bus": ["PCI"],
+    "vram": "896 KB Embedded DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "NeoMagic's first mobile graphics processor, pioneering a 128-bit 2D graphics engine combined with on-die embedded DRAM to drastically reduce laptop power consumption and board space."
+  },
+  {
+    "id": "neomagic-magicgraph-128v",
+    "brand": "NeoMagic",
+    "name": "NeoMagic MagicGraph 128V",
+    "chipset": "NM2090",
+    "releaseYear": 1996,
+    "bus": ["PCI"],
+    "vram": "1.125 MB Embedded DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Updated 128-bit mobile 2D accelerator adding hardware video playback acceleration (color space conversion and scaling) and increased embedded DRAM for 800x600 16-bit color."
+  },
+  {
+    "id": "neomagic-magicgraph-128zv",
+    "brand": "NeoMagic",
+    "name": "NeoMagic MagicGraph 128ZV",
+    "chipset": "NM2093",
+    "releaseYear": 1996,
+    "bus": ["PCI 2.1"],
+    "vram": "1.125 MB Embedded DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Widely adopted laptop 2D/video accelerator introducing Zoomed Video (ZV) port support for PCMCIA MPEG/video capture cards and improved dual-display LCD/CRT output."
+  },
+  {
+    "id": "neomagic-magicgraph-128zv-plus",
+    "brand": "NeoMagic",
+    "name": "NeoMagic MagicGraph 128ZV+",
+    "chipset": "NM2097",
+    "releaseYear": 1997,
+    "bus": ["PCI 2.1"],
+    "vram": "1.125 MB Embedded DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Enhanced revision of the NM2093 featuring faster 2D GUI BitBLT performance, refined power management, and full DirectDraw hardware overlay support."
+  },
+  {
+    "id": "neomagic-magicgraph-128xd",
+    "brand": "NeoMagic",
+    "name": "NeoMagic MagicGraph 128XD",
+    "chipset": "NM2160",
+    "releaseYear": 1997,
+    "bus": ["PCI 2.1"],
+    "vram": "2 MB Embedded DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Flagship MagicGraph 128-bit mobile GPU doubling embedded DRAM to 2 MB to support 1024x768 16-bit color on late-1990s business laptops like the IBM ThinkPad 560X/600 and Dell Latitude CP."
+  },
+  {
+    "id": "neomagic-magicmedia-256av",
+    "brand": "NeoMagic",
+    "name": "NeoMagic MagicMedia 256AV",
+    "chipset": "NM2200",
+    "releaseYear": 1998,
+    "bus": ["AGP 1x", "PCI"],
+    "vram": "2.5 MB Embedded DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Upgraded 256-bit mobile graphics and multimedia controller integrating AC'97 audio, DVD motion compensation, AGP interface support, and 2.5 MB eDRAM for 1024x768 24-bit true color."
+  },
+  {
+    "id": "neomagic-magicmedia-256av-plus",
+    "brand": "NeoMagic",
+    "name": "NeoMagic MagicMedia 256AV+",
+    "chipset": "NM2230",
+    "releaseYear": 1999,
+    "bus": ["AGP 1x", "PCI"],
+    "vram": "3 MB Embedded DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Expanded eDRAM revision of the NM2200 increasing embedded memory to 3 MB to accommodate higher refresh rates and improved DVD playback buffering on thin notebooks."
+  },
+  {
+    "id": "neomagic-magicmedia-256zx",
+    "brand": "NeoMagic",
+    "name": "NeoMagic MagicMedia 256ZX",
+    "chipset": "NM2360",
+    "releaseYear": 1999,
+    "bus": ["AGP 2x", "PCI"],
+    "vram": "4 MB Embedded DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "High-capacity 256-bit mobile graphics and audio chip doubling embedded DRAM to 4 MB to drive SXGA (1280x1024) laptop panels in 16-bit color, featured in systems like the IBM ThinkPad T20."
+  },
+  {
+    "id": "neomagic-magicmedia-256xl-plus",
+    "brand": "NeoMagic",
+    "name": "NeoMagic MagicMedia 256XL+",
+    "chipset": "NM2380",
+    "releaseYear": 1999,
+    "bus": ["AGP 2x", "PCI"],
+    "vram": "6 MB Embedded DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "NeoMagic's final and largest PC laptop GPU, packing 6 MB of on-die embedded DRAM to support UXGA (1600x1200) true-color displays before NeoMagic exited PC graphics for mobile ARM SoCs."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "headland-gc201",
+    "brand": "Headland Technology",
+    "name": "G2 GC201 (EGA)",
+    "chipset": "GC201",
+    "releaseYear": 1987,
+    "bus": ["ISA"],
+    "vram": "256 KB DRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Single-chip EGA controller developed with Gemini Technology for G-2 prior to the Headland Technology merger; integrated the graphics, sequencer, and attribute controllers."
+  },
+  {
+    "id": "headland-ht205",
+    "brand": "Headland Technology",
+    "name": "Headland HT205 / G2 GC205 (V7VGA)",
+    "chipset": "HT205 / GC205",
+    "releaseYear": 1988,
+    "bus": ["ISA"],
+    "vram": "256 KB - 1 MB DRAM / VRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Co-developed by G-2 and Video Seven as the GC205/V7VGA and rebranded HT205 after the 1989 merger; powered the Video Seven FastWrite, VRAM VGA, and VGA-16 cards."
+  },
+  {
+    "id": "headland-ht208",
+    "brand": "Headland Technology",
+    "name": "Headland HT208 / G2 GC208",
+    "chipset": "HT208 / GC208",
+    "releaseYear": 1989,
+    "bus": ["ISA"],
+    "vram": "256 KB - 512 KB DRAM / VRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Super VGA controller supporting up to 1024x768 (16-color interlaced) and 800x600 (16-color non-interlaced), hardware cursor, and linear addressing; used on the Video 7 VGA-1024i."
+  },
+  {
+    "id": "headland-ht209",
+    "brand": "Headland Technology",
+    "name": "Headland HT209",
+    "chipset": "HT209",
+    "releaseYear": 1990,
+    "bus": ["ISA"],
+    "vram": "512 KB - 1 MB VRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Enhanced dual-ported VRAM SVGA chipset adding 1024x768 256-color (8-bit) support to compete with the Tseng Labs ET4000; powered the Video 7 VRAM II."
+  },
+  {
+    "id": "headland-ht216",
+    "brand": "Headland Technology",
+    "name": "Headland HT216 / HT216-32",
+    "chipset": "HT216 / HT216-32",
+    "releaseYear": 1992,
+    "bus": ["ISA", "VLB"],
+    "vram": "512 KB - 1 MB DRAM / VRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Final Headland SVGA chipset featuring a built-in 2D graphics accelerator (raster ops, color expansion, 32x32 hardware cursor, without BitBlt) up to 1280x1024; produced in 16-bit ISA (HT216) and 32-bit VESA Local Bus (HT216-32) variants."
+  }
+]

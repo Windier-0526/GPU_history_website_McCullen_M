@@ -1,0 +1,26 @@
+[
+  {
+    "id": "mediavision-pro-graphics-1024",
+    "brand": "Media Vision",
+    "name": "Media Vision Pro Graphics 1024",
+    "chipset": "MVV452",
+    "releaseYear": 1993,
+    "bus": ["VESA Local Bus"],
+    "vram": "2 MB - 2.25 MB VRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "High-resolution 2D Windows graphics accelerator developed by Media Vision's Visual Technology Group (formerly Pellucid, an SGI spin-off), pairing the MVV452 accelerator with an MVV462 RAMDAC and a Cirrus Logic CL-GD5402 for legacy DOS VGA compatibility."
+  },
+  {
+    "id": "mediavision-pro-graphics-1280",
+    "brand": "Media Vision",
+    "name": "Media Vision Pro Graphics 1280",
+    "chipset": "MVV451",
+    "releaseYear": 1994,
+    "bus": ["VESA Local Bus"],
+    "vram": "4 MB VRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Workstation-oriented high-resolution 2D graphics accelerator supporting 1280x1024 true color output, originally engineered by Pellucid as a MIPS workstation framebuffer controller before being adapted to VLB and released shortly before Media Vision's collapse."
+  }
+]

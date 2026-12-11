@@ -1,0 +1,122 @@
+[
+  {
+    "id": "hitachi-hd46505-hd6845",
+    "brand": "Hitachi",
+    "name": "Hitachi HD46505 / HD6845 (CRTC)",
+    "chipset": "HD46505 / HD6845S",
+    "releaseYear": 1979,
+    "bus": ["ISA", "Integrated"],
+    "vram": "16 KB - 64 KB SRAM / DRAM",
+    "coreClockMHz": 2.0,
+    "status": "Discontinued",
+    "notes": "Second-source and enhanced pin-compatible version of the Motorola MC6845 CRT Controller; widely used in IBM MDA/CGA adapters, Apricot PC, Victor 9000, and Japanese home computers (Sharp, Sony, Panasonic)."
+  },
+  {
+    "id": "hitachi-hd6345",
+    "brand": "Hitachi",
+    "name": "Hitachi HD6345 (CMOS CRTC)",
+    "chipset": "HD6345",
+    "releaseYear": 1984,
+    "bus": ["ISA", "Integrated"],
+    "vram": "Up to 64 KB SRAM / DRAM",
+    "coreClockMHz": 4.5,
+    "status": "Discontinued",
+    "notes": "Low-power CMOS evolution of the HD6845/HD46505 adding smooth hardware scrolling, dual cursors, and split-screen capabilities for 8-bit and 16-bit computers."
+  },
+  {
+    "id": "hitachi-hd63484",
+    "brand": "Hitachi",
+    "name": "Hitachi HD63484 (ACRTC)",
+    "chipset": "HD63484",
+    "releaseYear": 1984,
+    "bus": ["ISA", "VME", "Integrated"],
+    "vram": "Up to 2 MB DRAM / VRAM",
+    "coreClockMHz": 8.0,
+    "status": "Discontinued",
+    "notes": "Landmark 2D vector and bitmapped graphics processor (Advanced CRT Controller) with 38 hardware drawing commands (lines, circles, polygons, fill, copy), 4096x4096 monochrome or 1024x1024 16-bit color support, and 2M pixels/sec fillrate."
+  },
+  {
+    "id": "hitachi-hd64400",
+    "brand": "Hitachi",
+    "name": "Hitachi HD64400 (GDP)",
+    "chipset": "HD64400",
+    "releaseYear": 1987,
+    "bus": ["Integrated"],
+    "vram": "Up to 4 MB DRAM / VRAM",
+    "coreClockMHz": 12.5,
+    "status": "Discontinued",
+    "notes": "Graphic Data Processor designed for high-resolution workstations and CAD terminals, expanding on the ACRTC architecture with faster BitBLT and vector drawing throughput."
+  },
+  {
+    "id": "hitachi-hd64410",
+    "brand": "Hitachi",
+    "name": "Hitachi HD64410 (ARTOP)",
+    "chipset": "HD64410",
+    "releaseYear": 1995,
+    "bus": ["Integrated"],
+    "vram": "2 MB - 4 MB DRAM",
+    "coreClockMHz": 20,
+    "status": "Discontinued",
+    "notes": "Predecessor to the Quick Series designed for SuperH RISC microcomputers in car navigation and AV systems; used separate memory partitions for natural images and font/pattern data."
+  },
+  {
+    "id": "hitachi-hd64411",
+    "brand": "Hitachi",
+    "name": "Hitachi HD64411 (Q2)",
+    "chipset": "HD64411",
+    "releaseYear": 1996,
+    "bus": ["Integrated"],
+    "vram": "512 KB - 4 MB EDO DRAM",
+    "coreClockMHz": 33,
+    "status": "Discontinued",
+    "notes": "First chip in Hitachi's Quick Series (Quick 2D Graphics Renderer) for SuperH processors; introduced Unified Graphics Memory (UGM), double buffering, 4-vertex polygon texture mapping (15,000 polygons/sec), and 16-bit color."
+  },
+  {
+    "id": "hitachi-hd64412",
+    "brand": "Hitachi",
+    "name": "Hitachi HD64412 (Q2i)",
+    "chipset": "HD64412",
+    "releaseYear": 1997,
+    "bus": ["Integrated"],
+    "vram": "512 KB - 4 MB EDO DRAM",
+    "coreClockMHz": 33,
+    "status": "Discontinued",
+    "notes": "Second-generation Quick Series renderer (Quick 2D Graphics Renderer Improved) adding hardware smooth-scrolling background layers, drawing halt/resume support, and an upgraded SuperH bus interface."
+  },
+  {
+    "id": "hitachi-hd64413",
+    "brand": "Hitachi",
+    "name": "Hitachi HD64413 (Q2SD)",
+    "chipset": "HD64413F / HD64413A",
+    "releaseYear": 1999,
+    "bus": ["Integrated"],
+    "vram": "Up to 32 MB SDRAM",
+    "coreClockMHz": 66,
+    "status": "Discontinued",
+    "notes": "Third-generation Quick Series accelerator doubling the drawing clock to 66 MHz, switching to SDRAM, and integrating live video capture, analog RGB output, and YUV-to-RGB conversion for car navigation and Internet TVs."
+  },
+  {
+    "id": "hitachi-sh7750-g3d",
+    "brand": "Hitachi",
+    "name": "Hitachi SH-4 Integrated 3D Geometry Engine (SH7750)",
+    "chipset": "SH7750",
+    "releaseYear": 1998,
+    "bus": ["Integrated"],
+    "vram": "Shared System SDRAM",
+    "coreClockMHz": 200,
+    "status": "Discontinued",
+    "notes": "Features a dedicated 128-bit 4-way SIMD floating-point vector unit built specifically for 3D Transform & Lighting (T&L) geometry calculations (>10 million polygons/sec), famously paired with the NEC/VideoLogic PowerVR2 in the Sega Dreamcast."
+  },
+  {
+    "id": "hitachi-sh7300-vpu",
+    "brand": "Hitachi",
+    "name": "Hitachi SH-Mobile VPU / 2D Engine (SH7300 / SH7290)",
+    "chipset": "SH7300 / SH7290",
+    "releaseYear": 2002,
+    "bus": ["Integrated"],
+    "vram": "Shared System SDRAM",
+    "coreClockMHz": 133,
+    "status": "Discontinued",
+    "notes": "Integrated hardware 2D graphics accelerator and MPEG-4 Video Processing Unit (VPU) inside Hitachi's SH-Mobile application processors prior to the 2003 Renesas spinoff."
+  }
+]

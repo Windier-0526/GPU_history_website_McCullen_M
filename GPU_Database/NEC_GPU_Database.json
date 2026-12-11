@@ -1,0 +1,110 @@
+[
+  {
+    "id": "nec-upd7220",
+    "brand": "NEC",
+    "name": "NEC µPD7220 (GDC)",
+    "chipset": "µPD7220 / µPD7220A",
+    "releaseYear": 1981,
+    "bus": ["ISA 8-bit", "ISA 16-bit", "C-Bus (PC-98)"],
+    "vram": "Up to 512 KB DRAM",
+    "coreClockMHz": 5,
+    "status": "Discontinued",
+    "notes": "Widely recognized as the first single-chip VLSI Graphics Processing Unit (GPU), featuring hardware primitives for lines, arcs, circles, and Kanji character rendering; used in NEC PC-9801, NEC APC, DEC Rainbow, and early Number Nine cards."
+  },
+  {
+    "id": "nec-upd72120",
+    "brand": "NEC",
+    "name": "NEC µPD72120 (AGDC)",
+    "chipset": "µPD72120",
+    "releaseYear": 1987,
+    "bus": ["ISA 16-bit", "C-Bus (PC-98)"],
+    "vram": "Up to 2 MB DRAM / VRAM",
+    "coreClockMHz": 8,
+    "status": "Discontinued",
+    "notes": "Advanced Graphics Display Controller succeeding the µPD7220, adding hardware BitBLT, window clipping, polygon fills, and faster raster operations for high-resolution workstations and later PC-98 systems."
+  },
+  {
+    "id": "nec-pegc",
+    "brand": "NEC",
+    "name": "NEC PEGC (Packed Pixel Graphics Controller)",
+    "chipset": "µPD72022 / PEGC",
+    "releaseYear": 1991,
+    "bus": ["C-Bus (PC-98)"],
+    "vram": "512 KB - 1 MB VRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "256-color packed-pixel 2D graphics controller developed for NEC PC-9821 desktops and laptops, overcoming the 16-color planar limitations of legacy µPD7220-based PC-9801 systems."
+  },
+  {
+    "id": "nec-te3e",
+    "brand": "NEC",
+    "name": "NEC TE3E (3D Graphics Engine)",
+    "chipset": "TE3E",
+    "releaseYear": 1994,
+    "bus": ["Proprietary Workstation Bus"],
+    "vram": "4 MB - 16 MB VRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Hardware 3D geometry and rendering accelerator built for NEC's EWS4800 Unix workstations, supporting Gouraud shading, Z-buffering, and hardware texture mapping."
+  },
+  {
+    "id": "nec-te4e",
+    "brand": "NEC",
+    "name": "NEC TE4E (3D Graphics Engine)",
+    "chipset": "TE4E",
+    "releaseYear": 1996,
+    "bus": ["PCI", "Proprietary Workstation Bus"],
+    "vram": "8 MB - 32 MB SDRAM / VRAM",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "Next-generation OpenGL 3D workstation graphics processor for NEC RISC/MIPS and Windows NT workstations, featuring dedicated geometry transformation and rasterization pipelines."
+  },
+  {
+    "id": "nec-powervr-midas3",
+    "brand": "NEC",
+    "name": "NEC PowerVR Midas3",
+    "chipset": "PowerVR Series1 (Midas3)",
+    "releaseYear": 1996,
+    "bus": ["PCI", "Proprietary Arcade Bus"],
+    "vram": "4 MB SDRAM + 2 MB Texture Memory",
+    "coreClockMHz": 60,
+    "status": "Discontinued",
+    "notes": "First-generation tile-based deferred rendering (TBDR) 3D accelerator developed with VideoLogic for Namco System 12/23 arcade boards and Compaq Presario OEM PCs, requiring a separate 2D VGA card."
+  },
+  {
+    "id": "nec-powervr-pcx1",
+    "brand": "NEC",
+    "name": "NEC PowerVR PCX1",
+    "chipset": "PowerVR Series1 (PCX1)",
+    "releaseYear": 1996,
+    "bus": ["PCI"],
+    "vram": "4 MB SDRAM",
+    "coreClockMHz": 60,
+    "status": "Discontinued",
+    "notes": "Single-chip consumer PCI 3D add-in accelerator (used in the VideoLogic Apocalypse 3D) featuring tile-based deferred rendering, infinite plane hidden-surface removal, and 32-bit internal precision."
+  },
+  {
+    "id": "nec-powervr-pcx2",
+    "brand": "NEC",
+    "name": "NEC PowerVR PCX2",
+    "chipset": "PowerVR Series1 (PCX2)",
+    "releaseYear": 1997,
+    "bus": ["PCI"],
+    "vram": "4 MB SDRAM",
+    "coreClockMHz": 66,
+    "status": "Discontinued",
+    "notes": "Die-shrunk 350nm revision of the PCX1 (used in the Matrox m3D and VideoLogic Apocalypse 3Dx) adding hardware bilinear texture filtering and floating-point setup while remaining a 3D-only add-in card."
+  },
+  {
+    "id": "nec-powervr2-clx2",
+    "brand": "NEC",
+    "name": "NEC PowerVR2 (CLX2 / Neon 250)",
+    "chipset": "PowerVR Series2 (CLX2 / PMX1)",
+    "releaseYear": 1998,
+    "bus": ["AGP 2x", "PCI", "Proprietary Console Bus"],
+    "vram": "8 MB - 32 MB SDRAM",
+    "coreClockMHz": 100,
+    "status": "Discontinued",
+    "notes": "Second-generation PowerVR GPU fabricated by NEC, famous for powering the Sega Dreamcast (CLX2 at 100 MHz with 8 MB VRAM) and released on PC as the integrated 2D/3D VideoLogic Neon 250 (PMX1 at 125 MHz with 32 MB SDRAM)."
+  }
+]

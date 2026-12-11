@@ -1,0 +1,98 @@
+[
+  {
+    "id": "intel-iris-xe-dg1",
+    "brand": "Intel",
+    "name": "Intel Iris Xe (DG1)",
+    "chipset": "DG1 (Xe-LP)",
+    "releaseYear": 2021,
+    "bus": ["PCIe 4.0 x4"],
+    "vram": "4 GB LPDDR4X",
+    "coreClockMHz": 1100,
+    "status": "Discontinued",
+    "notes": "Intel's first discrete Xe-LP graphics card distributed strictly to OEM system integrators; features 80 Execution Units (640 shaders), a 128-bit memory bus, and 30W TDP."
+  },
+  {
+    "id": "intel-arc-a310",
+    "brand": "Intel",
+    "name": "Intel Arc A310",
+    "chipset": "ACM-G11 (Xe-HPG)",
+    "releaseYear": 2022,
+    "bus": ["PCIe 4.0 x8"],
+    "vram": "4 GB GDDR6",
+    "coreClockMHz": 2000,
+    "status": "Active",
+    "notes": "Entry-level Alchemist desktop GPU featuring 6 Xe-cores (96 EUs / 768 shaders), 6 ray-tracing units, a 64-bit memory bus, hardware AV1 encoding, and a 75W TDP."
+  },
+  {
+    "id": "intel-arc-a380",
+    "brand": "Intel",
+    "name": "Intel Arc A380",
+    "chipset": "ACM-G11 (Xe-HPG)",
+    "releaseYear": 2022,
+    "bus": ["PCIe 4.0 x8"],
+    "vram": "6 GB GDDR6",
+    "coreClockMHz": 2000,
+    "status": "Active",
+    "notes": "First retail Arc Alchemist desktop GPU utilizing the full ACM-G11 die with 8 Xe-cores (128 EUs / 1024 shaders), 8 ray-tracing units, a 96-bit memory bus, and 75W TDP."
+  },
+  {
+    "id": "intel-arc-a580",
+    "brand": "Intel",
+    "name": "Intel Arc A580",
+    "chipset": "ACM-G10 (Xe-HPG)",
+    "releaseYear": 2023,
+    "bus": ["PCIe 4.0 x16"],
+    "vram": "8 GB GDDR6",
+    "coreClockMHz": 1700,
+    "status": "Active",
+    "notes": "Midrange Alchemist desktop GPU built on a cut-down ACM-G10 die with 24 Xe-cores (384 EUs / 3072 shaders), 24 ray-tracing units, a 256-bit memory bus (512 GB/s), and 185W TDP."
+  },
+  {
+    "id": "intel-arc-a750",
+    "brand": "Intel",
+    "name": "Intel Arc A750",
+    "chipset": "ACM-G10 (Xe-HPG)",
+    "releaseYear": 2022,
+    "bus": ["PCIe 4.0 x16"],
+    "vram": "8 GB GDDR6",
+    "coreClockMHz": 2050,
+    "status": "Active",
+    "notes": "Upper-midrange Alchemist desktop GPU with 28 Xe-cores (448 EUs / 3584 shaders), 28 ray-tracing units, a 256-bit memory bus (512 GB/s), and 225W TDP."
+  },
+  {
+    "id": "intel-arc-a770",
+    "brand": "Intel",
+    "name": "Intel Arc A770 (8GB / 16GB)",
+    "chipset": "ACM-G10 (Xe-HPG)",
+    "releaseYear": 2022,
+    "bus": ["PCIe 4.0 x16"],
+    "vram": "8 GB / 16 GB GDDR6",
+    "coreClockMHz": 2100,
+    "status": "Active",
+    "notes": "Flagship Alchemist desktop GPU featuring the full ACM-G10 die with 32 Xe-cores (512 EUs / 4096 shaders), 32 ray-tracing units, a 256-bit memory bus (up to 560 GB/s), and 225W TDP."
+  },
+  {
+    "id": "intel-arc-b570",
+    "brand": "Intel",
+    "name": "Intel Arc B570",
+    "chipset": "BMG-G21 (Xe2-HPG)",
+    "releaseYear": 2025,
+    "bus": ["PCIe 4.0 x8"],
+    "vram": "10 GB GDDR6",
+    "coreClockMHz": 2500,
+    "status": "Active",
+    "notes": "Mainstream Battlemage desktop GPU built on TSMC N5 with 18 Xe2-cores (2304 shaders), 18 ray-tracing units, 144 XMX AI engines (203 INT8 TOPS), a 160-bit memory bus (380 GB/s), and 150W TBP."
+  },
+  {
+    "id": "intel-arc-b580",
+    "brand": "Intel",
+    "name": "Intel Arc B580",
+    "chipset": "BMG-G21 (Xe2-HPG)",
+    "releaseYear": 2024,
+    "bus": ["PCIe 4.0 x8"],
+    "vram": "12 GB GDDR6",
+    "coreClockMHz": 2670,
+    "status": "Active",
+    "notes": "Performance Battlemage desktop GPU utilizing the full BMG-G21 die with 20 Xe2-cores (2560 shaders), 20 ray-tracing units, 160 XMX AI engines (233 INT8 TOPS), a 192-bit memory bus (456 GB/s), XeSS 2 frame generation, and 190W TBP."
+  }
+]

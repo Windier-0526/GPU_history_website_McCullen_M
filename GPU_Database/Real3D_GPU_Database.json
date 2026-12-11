@@ -1,0 +1,122 @@
+[
+  {
+    "id": "real3d-intel-i740-starfighter-agp",
+    "brand": "Real3D (Lockheed Martin / Intel)",
+    "name": "StarFighter AGP (Intel740)",
+    "chipset": "Intel740 (i740 / Project Auburn)",
+    "releaseYear": 1998,
+    "bus": ["AGP 2x"],
+    "vram": "4 MB - 8 MB SDRAM / SGRAM",
+    "coreClockMHz": 66,
+    "status": "Discontinued",
+    "notes": "Co-developed by Real3D, Intel, and Chips and Technologies; relies on Direct Memory Execution (DiME) over AGP 2x to store textures in system RAM while using onboard VRAM strictly as a frame buffer."
+  },
+  {
+    "id": "real3d-intel-i740-starfighter-pci",
+    "brand": "Real3D (Lockheed Martin / Intel)",
+    "name": "StarFighter PCI (Intel740)",
+    "chipset": "Intel740 (i740) + Real3D R3D-040 Bridge",
+    "releaseYear": 1998,
+    "bus": ["PCI"],
+    "vram": "8 MB - 24 MB SDRAM (8 MB Frame Buffer + 8 MB–16 MB Texture RAM)",
+    "coreClockMHz": 66,
+    "status": "Discontinued",
+    "notes": "Uses Real3D's custom R3D-040 PCI-to-AGP bridge chip to emulate AGP texturing via dedicated onboard local texture memory; also released in a StarFighter VCAM variant with video capture."
+  },
+  {
+    "id": "real3d-intel-i740-lightspeed",
+    "brand": "Real3D (Lockheed Martin / Intel)",
+    "name": "Lightspeed 740",
+    "chipset": "Intel740 (i740)",
+    "releaseYear": 1999,
+    "bus": ["AGP 2x", "PCI"],
+    "vram": "8 MB SDRAM",
+    "coreClockMHz": 66,
+    "status": "Discontinued",
+    "notes": "Value-oriented retail refresh of the StarFighter i740 lineup released shortly before Lockheed Martin shut down Real3D and sold its IP to Intel in October 1999."
+  },
+  {
+    "id": "real3d-ge-model2-tmu",
+    "brand": "Real3D (GE Aerospace / Martin Marietta)",
+    "name": "Sega Model 2 Texture Mapping ASICs",
+    "chipset": "GE Aerospace / Martin Marietta Custom Texture ASICs",
+    "releaseYear": 1993,
+    "bus": ["Proprietary Arcade Board"],
+    "vram": "Up to 35.46 MB Video/Texture Memory",
+    "coreClockMHz": 50,
+    "status": "Discontinued",
+    "notes": "Developed prior to the formal Real3D spin-off in partnership with Sega AM2 and Fujitsu; added real-time hardware texture mapping, trilinear filtering, and texture anti-aliasing to Sega's Model 2 arcade board."
+  },
+  {
+    "id": "real3d-lockheed-r3d100",
+    "brand": "Real3D (Lockheed Martin)",
+    "name": "R3D/100",
+    "chipset": "R3D/100 (Geometry, Graphics & Texture Processors)",
+    "releaseYear": 1996,
+    "bus": ["PCI"],
+    "vram": "Up to 8 MB CDRAM (Texture) + Mitsubishi 3D-RAM (Frame/Depth Buffer)",
+    "coreClockMHz": null,
+    "status": "Discontinued",
+    "notes": "7-chip real-time 3D accelerator chipset designed for Windows NT workstations and commercial simulation; featured full hardware geometry transformation, lighting, and anti-aliasing over a 32-bit PCI interface."
+  },
+  {
+    "id": "real3d-lockheed-pro1000",
+    "brand": "Real3D (Lockheed Martin)",
+    "name": "R3D/PRO-1000",
+    "chipset": "R3D/PRO-1000",
+    "releaseYear": 1996,
+    "bus": ["Proprietary (Workstation / Sega Model 3)"],
+    "vram": "Mitsubishi 3D-RAM + CDRAM (Up to 64 MB Graphic ROM on Model 3)",
+    "coreClockMHz": 66,
+    "status": "Discontinued",
+    "notes": "High-end real-time 3D image generator engine built for military/commercial flight simulators and licensed to Sega for the Model 3 arcade platform (running at 50 MHz on Step 1.0/2.0 and 66 MHz on Step 1.5)."
+  },
+  {
+    "id": "real3d-sega-saturn2-asic",
+    "brand": "Real3D (Lockheed Martin / Sega)",
+    "name": "Sega 'Saturn 2' Single-Chip R3D/100 Derivative",
+    "chipset": "Custom Single-Chip R3D/100 ASIC",
+    "releaseYear": null,
+    "bus": ["Proprietary Console Bus"],
+    "vram": null,
+    "coreClockMHz": null,
+    "status": "Canceled",
+    "notes": "Single-chip cost-reduced derivative of the R3D/100 architecture pitched to Sega in 1995–1996 as a potential 'Saturn 2' console or arcade-grade Saturn upgrade; rejected by Sega in favor of competing Dreamcast proposals (Blackbelt / Katana)."
+  },
+  {
+    "id": "real3d-lockheed-r3d200",
+    "brand": "Real3D (Lockheed Martin)",
+    "name": "R3D/200",
+    "chipset": "R3D/200",
+    "releaseYear": null,
+    "bus": ["PCI", "AGP"],
+    "vram": null,
+    "coreClockMHz": null,
+    "status": "Canceled",
+    "notes": "Planned next-generation workstation and simulation successor to the R3D/100 chipset; shelved as Real3D pivoted toward consumer PC partnerships with Intel and was dissolved in October 1999."
+  },
+  {
+    "id": "real3d-intel-i752-starfighter2",
+    "brand": "Real3D (Lockheed Martin / Intel)",
+    "name": "Intel752 / StarFighter 2 (Portola)",
+    "chipset": "Intel752 (i752 / Portola)",
+    "releaseYear": 1999,
+    "bus": ["AGP 2x"],
+    "vram": "8 MB - 16 MB SDRAM",
+    "coreClockMHz": 100,
+    "status": "Canceled",
+    "notes": "Discrete successor to the Intel740 co-developed with Real3D featuring a dual-pixel pipeline and local frame/texture memory; canceled as a standalone AGP add-in card just prior to launch and repurposed directly into the integrated Intel i810 chipset."
+  },
+  {
+    "id": "real3d-intel-i754-coloma",
+    "brand": "Real3D (Lockheed Martin / Intel)",
+    "name": "Intel754 (Coloma)",
+    "chipset": "Intel754 (i754 / Coloma)",
+    "releaseYear": null,
+    "bus": ["AGP 4x"],
+    "vram": "16 MB - 32 MB SDRAM",
+    "coreClockMHz": null,
+    "status": "Canceled",
+    "notes": "Follow-up discrete AGP 4x GPU design planned after the i752; canceled following the cancellation of the discrete i752 and Lockheed Martin's closure of Real3D in October 1999."
+  }
+]
