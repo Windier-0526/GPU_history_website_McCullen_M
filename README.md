@@ -17,7 +17,7 @@ _**this is a work in progress**_
 - add personalisation:
     - Login / Sign in
     - User Colection (through picking a specific GPU from the database)
-- Added Sub-Branded GPU's (e.g. Asus, MSI, ect.)
+- Added AIB (Add-in-Board) GPU's (e.g. Asus, MSI, ect.)
 
 ------------------------------------------------------------------------------
 
