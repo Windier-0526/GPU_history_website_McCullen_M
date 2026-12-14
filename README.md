@@ -32,7 +32,9 @@ _**Computer Part History Website**_
 
 ------------------------------------------------------------------------------
 
+#####################################################################################################
 _**Brands:**_
+---------------------------------------------------------------------------------
 **GPU**
 - 3dfx Interactive
 - 3dlabs
@@ -78,6 +80,7 @@ _**Brands:**_
 - Weitek
 - XGI
 - Zhaoxin
+----------------------------------------------------------------------------
 **CPU**
 - Intel
 - AMD
@@ -102,7 +105,7 @@ _**Brands:**_
 - Zhaoxin
 - Shenzhen State Microelectronics
 - Kombinat Mikroelektronik Erfurt
-
+------------------------------------------------------------------------------------------------
 **RAM**
 - Corsair
 - G.Skill
@@ -192,6 +195,7 @@ _**Brands:**_
 - Winbond
 - Mosel Vitelic
 
+---------------------------------------------------------------------------------------------------
 **PSU**
 - Corsair
 - Seasonic
@@ -293,7 +297,7 @@ _**Brands:**_
 - Acer
 - Fujitsu
 - Medion
-
+-----------------------------------------------------------------------------------------
 **Motherboard**
 - ASUS
 - MSI (Micro-Star International)
@@ -402,7 +406,7 @@ _**Brands:**_
 - UMC (United Microelectronics Corporation)
 - VTech
 - Winfast
-
+---------------------------------------------------------------------------------------------
 **HDD/SSD/NVMe**
 - Western Digital (WD)
 - Seagate
@@ -575,6 +579,7 @@ _**Brands:**_
 - Huawei
 - Dahua
 - ZTE
+#####################################################################################################
 
 each brand gets its own _GPU_Database so then the user can filter / chose which one they want 
 
