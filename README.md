@@ -68,20 +68,30 @@ HTML, CSS -- presentation
 
 JavaScript -- prosessing
 
-Json -- Data bases
+Json -- Databases
 
 **Json Database format**
 
  {
     "id": "paradise-wd-wd90c20",
+    
     "brand": "Paradise Systems (Western Digital)",
+    
     "name": "WD90C20",
+    
     "chipset": "WD90C20",
+    
     "releaseYear": 1990,
+    
     "bus": ["ISA 16-bit"],
+    
     "vram": "256 KB - 512 KB DRAM",
+    
     "coreClockMHz": null,
+    
     "status": "Discontinued",
+    
     "notes": "Low-power portable VGA controller supporting monochrome and color LCD panels alongside simultaneous CRT output for early 286/386 notebooks."
+    
   }
 
