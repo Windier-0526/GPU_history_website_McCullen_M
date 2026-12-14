@@ -73,6 +73,7 @@ Json -- Databases
 **Json Database format**
 
  {
+ 
     "id": "paradise-wd-wd90c20",
     
     "brand": "Paradise Systems (Western Digital)",
