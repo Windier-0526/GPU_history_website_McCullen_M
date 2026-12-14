@@ -1,0 +1,61 @@
+Before the year 2000 (spanning the late 1970s through 1999), roughly 40 companies designed display controllers, 2D VGA chips, and early 3D accelerators.
+Note that PCI Express (PCIe) did not exist before 2000—every graphics card from the 1900s used older desktop slots like ISA, MCA, EISA, VESA Local Bus (VLB), PCI, or AGP.
+Here is the complete breakdown of the brands that designed graphics silicon from the very first chips in the late 1970s up to December 1999.
+
+1. The Early Pioneers (Late 1970s – 1980s)
+During this era, chips were known as CRT Controllers (CRTCs) and 2D VGA/SVGA adapters rather than "GPUs" (a term popularized by NVIDIA in 1999).
+•	NEC — Created the μPD7220 (1982), widely considered the first single-chip graphics display processor, capable of drawing lines, arcs, and characters in hardware.
+•	MOS Technology / Commodore — Designed the VIC-II (1982) for the Commodore 64 and the Agnus/Denise chipset (1985) for the Amiga, which featured pioneering hardware blitters and copper coprocessors.
+•	IBM — Established the PC display standards with the MDA, CGA (1981), EGA (1984), PGA (1984), and VGA (1987) architectures, plus the 8514/A and XGA accelerators.
+•	Texas Instruments (TI) — Released the TMS34010 (1986), the first fully programmable graphics processor, heavily used in high-end CAD workstations and arcade boards.
+•	Hitachi — Produced the HD63484 ACRTC (1984), a major advanced CRT controller used in early workstations and CAD cards.
+•	Silicon Graphics (SGI) — Pioneered 3D graphics hardware for workstations (Geometry Engine, 1982) and invented OpenGL.
+•	Tseng Labs — Famous for ultra-fast DOS/Windows 2D SVGA chips like the ET3000 (1987) and ET4000 (1989).
+•	Chips and Technologies (C&T) — Created the first third-party EGA-compatible chipset (1985) and dominated early laptop/desktop VGA clones.
+•	Paradise Systems (acquired by Western Digital) — One of the largest makers of early VGA and SVGA cards (PVGA1A, WD90Cxx).
+•	Headland Technology / Video Seven — Produced popular EGA and early SVGA adapters in the late 1980s.
+•	Genoa Systems — Known for early Super EGA and Super VGA cards in the late 1980s.
+
+2. The 2D GUI Accelerator Era (1990 – 1995)
+As Windows 3.1 and Windows 95 took over, brands competed to build dedicated 2D hardware accelerators (handling BitBLT and hardware cursors) for ISA, VLB, and early PCI slots.
+•	ATI Technologies — Founded in 1985; dominated the early 90s with the Mach8, Mach32, and Mach64 2D accelerators before launching the 3D Rage series.
+•	S3 Graphics — Revolutionized Windows acceleration with the S3 86C911 (1991), Trio32/64, and ViRGE series.
+•	Cirrus Logic — One of the highest-volume 2D VGA/SVGA chipmakers of the 1990s (CL-GD54xx series).
+•	Trident Microsystems — Ubiquitous budget SVGA chipmaker (TVGA8900, TVGA9000, TGUI9440).
+•	Matrox — Dominated high-resolution 2D workstation and CAD graphics with the Impression and Millennium (MGA-2064W) series.
+•	Number Nine Visual Technology — Created the Imagine 128 (1994), the first 128-bit consumer/workstation graphics processor.
+•	Weitek — Made the Power 9000 (P9000) and P9100, high-end 2D Windows accelerators used by Diamond Viper cards.
+•	Oak Technology — Known for budget ISA/VLB VGA cards like the OTI-037 and OTI-077.
+•	Avance Logic — Produced low-cost 2D GUI accelerators (ALG2101, ALG2228) before being bought by Realtek.
+•	ARK Logic — Created fast DOS/Windows 2D chips like the ARK1000PV and ARK2000PV.
+•	IIT (Integrated Information Technology) — Produced the AGX-014/015 XGA-compatible 2D accelerators.
+•	Appian Technology — Specialized in multi-monitor 2D workstation cards.
+
+3. The 3D Accelerator Boom (1995 – 1999)
+Between 1995 and 1999, dozens of startups raced to bring texture-mapped 3D gaming to PCs. Almost all were acquired or went bankrupt by 2000.
+•	3dfx Interactive — Changed PC gaming forever with the Voodoo Graphics (1996), Voodoo2 (1998, introducing SLI), and Voodoo3 (1999).
+•	NVIDIA — Launched the NV1 (1995), gained traction with the RIVA 128 (1997) and RIVA TNT/TNT2 (1998–1999), and coined the term "GPU" with the GeForce 256 in October 1999.
+•	Rendition — Created the Vérité V1000 (1996) and V2100/V2200, famous for powering the hardware-accelerated version of Quake (vQuake).
+•	PowerVR (VideoLogic / NEC) — Pioneered tile-based deferred rendering with the PCX1 and PCX2 (1996–1997) 3D-only add-in cards.
+•	3dlabs — Brought workstation OpenGL 3D to PCs with the Permedia, Permedia 2, and GLINT chips.
+•	Chromatic Research — Created the Mpact! media processor (1996), combining 2D, 3D, DVD decoding, and audio on one chip.
+•	Alliance Semiconductor — Released the ProMotion AT24/AT25/AT3D 2D/3D combo chips.
+•	Macronix — Produced the MX86251 3D accelerator (similar to Voodoo Rush).
+•	SiS (Silicon Integrated Systems) — Entered the 3D market in the late 90s with the SiS 6326 (1997) and SiS 300 (1999).
+•	Intel — Released its first discrete 3D AGP graphics card, the Intel740 (i740), in 1998 (co-developed with Real3D).
+•	Real3D — Spin-off of Lockheed Martin's military flight simulator division; co-designed the Intel i740 and made the StarFighter AGP/PCI cards.
+•	ArtX — Founded by former SGI engineers in 1997; designed integrated 3D chipsets and the Nintendo GameCube GPU before ATI acquired them in early 2000.
+•	Sigma Designs — Produced the REALmagic MPEG/3D cards in the mid-1990s.
+•	OPTi — Known primarily for motherboard chipsets, also produced budget 2D/3D graphics chips (82C264).
+•	Media Vision — Released the Pro Graphics 1024/1280 workstation cards in the early 90s.
+
+How to Combine This With Your Museum Idea
+Since 1900s cards (1978–1999) use ISA, VLB, PCI, and AGP, while modern cards (2004–present) use PCIe, you have a great way to structure your museum:
+Museum Wing	Years Covered	Slot / Bus Interface	Key Brands
+Wing 1: Pre-2000 Classics	1978 – 1999	ISA, VLB, PCI, AGP	3dfx, ATI, NVIDIA (RIVA/GeForce 256), S3, Matrox, Tseng Labs, Rendition, PowerVR, Cirrus Logic, Trident
+Wing 2: The PCIe Era	2004 – Present	PCIe 1.0 – 5.0	NVIDIA, ATI/AMD, Intel, Matrox, S3, XGI, Moore Threads
+How would you like to structure the museum now? Let me know if you want to:
+•	Include both eras (1978–1999 pre-PCIe classics + 2004–present desktop PCIe cards) in your website code
+•	Add a "Bus / Slot Type" filter (ISA, VLB, PCI, AGP, PCIe) so visitors can browse by hardware generation
+•	Start with a curated list of landmark pre-2000 cards (like the IBM CGA, Tseng ET4000, S3 ViRGE, 3dfx Voodoo2, and GeForce 256) added to your HTML/JS template
+
