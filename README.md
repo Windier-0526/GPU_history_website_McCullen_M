@@ -65,10 +65,13 @@ each brand gets its own _GPU_Database so then the user can filter / chose which 
 **CODE**
 
 HTML, CSS -- presentation
+
 JavaScript -- prosessing
+
 Json -- Data bases
 
 **Json Database format**
+
  {
     "id": "paradise-wd-wd90c20",
     "brand": "Paradise Systems (Western Digital)",
