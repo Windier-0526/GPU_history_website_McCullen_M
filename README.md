@@ -12,6 +12,21 @@ this is a work in progress
     - Information pages about each brand
     - Information pages about each 'big' GPU's jumps
 - add CSS pages to each HTML page
+- Allow users to go to the genuine Display Drivers (if applicable) from the website
+- test page layout using Local Host (LocalHost:8000)
+- add personalisation:
+    - Login / Sign in
+    - User Colection (through picking a specific GPU from the database)
+- Added Sub-Branded GPU's (e.g. Asus, MSI, ect.)
+  
+**Posible additions**
+
+  __**Computer Part History Website**__
+  - Do a CPU history history within this program
+  - Do a RAM history history within this program
+  - Do a Motherboard history within this program
+  - Do a SSD/HDD/NVMe history within this program
+  - Do a bottleneck calculator within the website
 
 **Brands:**
 
