@@ -22,6 +22,8 @@ _**this is a work in progress**_
 ------------------------------------------------------------------------------
 
 _**Computer Part History Website**_
+_this is the overal plan for the future of the **GPU_history_Website**and all of the items within the list below is the 'To-Do' list_
+- Re-Format GPU database to include Wattage
 - Do a CPU history history within this program
 - Do a RAM history history within this program
 - Do a Motherboard history within this program
